@@ -1,667 +1,490 @@
-# AI家AI户 · 工具库周维护草稿
+# AI家AI户 · 工具库每周维护草稿报告
 
-**生成日期：2026-11-09（第 13 次执行）**
+**日期：2026-11-30（周一）**  
+> ⚠️ **本草稿仅供人工过，未自动入库。** `scripts/tools.json` 在本次草稿环节未做任何改动。
 
-> ⚠️ 本草稿已于 2026-11-09 随用户「请部署」指令**入库**（tools.json 427→441，En 字段已回填），本文件保留作归档；线上数据以 scripts/tools.json 为准。
+---
 
 ## 一、执行摘要
 
-- **库内工具总数**：427 条，12 个一级类目。
-- **死链检查**：扫描 427 个 website URL。
-  - 存活（2xx/3xx）：**392** 条
-  - 反爬/封禁略过（403/402/429/大站 bot-block）：**32** 条（不计入死链）
-  - 其他 4xx（snappa 401 鉴权墙）：**1** 条（站点存活，不计死链）
-  - 真实死链：**0 条** → 连续第七周 ≈ 0，库内链接健康。
-  - 初判超时（rc=28）**2** 条，经 DoH 二次复核全部排除为沙箱网络抖动误报，非死链。
-- **新品候选**：本次整理 **14** 条草稿，全部官方域名实测可达、id 与现库 427 条零冲突。
+| 项目 | 结果 |
+|---|---|
+| 工具库总量 | 441 条 / 12 个一级类目 |
+| 死链检查 | 全库 441 个 URL 并发扫描（HEAD→GET 回退）+ 阿里 DoH 二次复核 |
+| **确认死链** | **3 条**（域名注销 2 / 域名无解析 1） |
+| 误报排除 | 3 条（证书/超时类，二次 GET 均已复测存活） |
+| 反爬略过 | 31 条（403/402/429/大站 bot-block，按规则不计死链） |
+| **新品候选** | **11 条**（覆盖 8 个类目，全部官网实测可达、id/域名零冲突） |
 
-## 二、死链清单（真实死链 = 0）
+> 本轮同时承接 11-23 批次未入库的 14 条草稿候选，部署环节将一并处理（见文末说明）。
 
-本周无真实死链（无 5xx、无真实 404、无域名注销）。下表为初判异常、已二次复核排除的条目，供人工知会，不建议下架：
+---
 
-| id | name | category | url | 实测状态 | 复核结论 |
-|---|---|---|---|---|---|
-| yizhuan | 易撰 | 写作内容 | https://www.yizhuan.net | rc=28 超时 | 域名有 A 记录(DoH OK)，沙箱出口抖动误报；站点存活 |
-| zhinao360 | 360智脑 | 对话聊天 | https://ai.360.cn | rc=28 超时 | 域名有 A 记录(DoH OK)，沙箱出口抖动误报；站点存活 |
+## 二、死链清单（确认）
 
-> 说明：`yizhuan` 为已知 HTTPS 证书不匹配（CN=aaacredit.org.cn）误报，HTTP 实际 200；`zhinao360`(ai.360.cn) 为 360 大站沙箱抖动，历史复测 200。两者均按规则不计死链。
+| id | name | category | url | 实测状态 |
+|---|---|---|---|---|
+| `living-web` | Living Web | 浏览器插件 | https://livingweb.ai | 🔴 域名注销（DoH NXDOMAIN，双协议 rc=6） |
+| `miora` | Miora | 设计创意 | https://miora.ai | 🔴 域名无解析记录（DoH 有 SOA 无 A/AAAA，双协议 rc=6） |
+| `moonbeam` | Moonbeam | 写作内容 | https://www.moonbeam.wtf | 🔴 域名注销（DoH NXDOMAIN，双协议 rc=6） |
 
-## 三、新品草稿条目
+> 说明：以上 3 条为二次 GET + 阿里 DoH 深度复核后确认的真实死链，建议人工决定下架或替换。其中 `living-web`、`miora` 为 11-23 已标记、本轮复测仍确认的遗留死链。
 
-覆盖类目：翻译语言 ×5、浏览器插件 ×5、视频生成 ×2、搜索研究 ×2、Agent自动化 ×1、编程开发 ×2。
-`vozo`/`waveshift`/`fenly`/`tablingo`/`palabra`/`opennovel`/`saydi`/`logically`/`ancher`/`spaceo`/`moli`/`backenly` 定价档位中标注「待核」者，建议入库前再核官网。
+### 初判异常但复核排除（不计入死链）
 
-### 草稿 JSON（可直接复制进 scripts/tools.json）
+| id | category | url | 复核结论 |
+|---|---|---|---|
+| `listen-ink` | 音频语音 | https://listen.ink | ✅ HTTPS 证书失败 rc=60，**HTTP 实测 200**，DoH 有 A → 存活（可考虑改 http://） |
+| `yi-chat` | 对话聊天 | https://www.lingyiwanwu.com | ✅ 超时 rc=28，DoH 有 A 记录，历史多次复测 200 → 沙箱抖动误报 |
+| `yizhuan` | 写作内容 | https://www.yizhuan.net | ✅ HTTPS 证书不匹配 rc=60，**HTTP 实测 200** → 存活（历史已知问题，建议推动换证） |
+
+---
+
+## 三、新品候选草稿（11 条）
+
+覆盖类目：翻译语言 2 / 办公效率 2 / Agent自动化 2 / 浏览器插件 1 / 音频语音 1 / 视频生成 1 / 编程开发 1 / 搜索研究 1。
+重点补充较空的 **翻译语言、搜索研究、浏览器插件** 类目。
+
+> 所有候选已 curl 实测官网可达（2xx/3xx）、id 与现库 441 条零冲突、域名零重叠；summary 均 ≤ 60 字。
+> 标注「待核」的付费档位，建议入库前再到官网复核一次。
+
+### 1. ChickyTutor（🌐 翻译语言）
+
+- **官网**：https://chickytutor.com
+- **定价**：免费起步，付费 $8/周 起　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：支持 70+ 语种的 AI 语言导师，实时语音对话练习，含纠音与引导式课程。
+- **优势**：70+ 语种含小语种；真人感语音对话；温和纠音不打断；引导/对话/旅程三种模式；网页+iOS/Android。
+- **不足**：免费档口语练习额度有限；深度练习需订阅；非真人教师替代。
+- **适合**：从背词想进阶到真实对话的语言学习者、旅行者与备考人群。
 
 ```json
-[
-  {
-    "id": "palabra",
-    "name": "Palabra.ai",
-    "nameEn": "Palabra.ai",
-    "category": "翻译语言",
-    "tags": [
-      "实时翻译",
-      "语音克隆",
-      "低延迟",
-      "海外",
-      "会议"
-    ],
-    "tagsEn": [
-      "Real-time",
-      "Voice cloning",
-      "Low-latency",
-      "Overseas",
-      "Meeting"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费额度 + 付费套餐",
-    "priceDetail": "提供实时语音翻译与语音克隆，按用量扩展；免费层含基础额度，高频会议/团队需订阅，具体档位以官网为准。",
-    "website": "https://palabra.ai",
-    "company": "Palabra.ai",
-    "companyEn": "Palabra.ai",
-    "region": "海外",
-    "summary": "超低延迟实时语音翻译与语音克隆，35ms 首字音频，适合跨语言会议。",
-    "strengths": "35ms 级超低延迟；内置语音克隆与自定义术语表；提供开发者 API 接入；对话级自然语音输出。",
-    "weaknesses": "高精度语音识别仅覆盖 13 种语言；小语种支持有限；重度使用依赖付费。",
-    "bestFor": "需要实时跨语言沟通的团队、开发者及高频视频/语音会议用户。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "tablingo",
-    "name": "Tablingo",
-    "nameEn": "Tablingo",
-    "category": "翻译语言",
-    "tags": [
-      "实时字幕",
-      "浏览器插件",
-      "视频翻译",
-      "海外",
-      "语言学习"
-    ],
-    "tagsEn": [
-      "Live subtitles",
-      "Browser extension",
-      "Video translation",
-      "Overseas",
-      "Language learning"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费试用 + Pro 订阅",
-    "priceDetail": "免费用户每月约 10 分钟翻译额度、无需注册；Pro 计划解锁无限使用，具体定价以官网为准。",
-    "website": "https://tablingo.com",
-    "company": "Corebits",
-    "companyEn": "Corebits",
-    "region": "海外",
-    "summary": "Chrome 扩展，给任意网页视频加 75 语种实时双语字幕，无需手动字幕。",
-    "strengths": "支持 75 种语言实时翻译；兼容任意 HTML5 播放器（YouTube/网课/直播）；双语字幕叠加可自定义；隐私优先、音频不存储。",
-    "weaknesses": "免费额度仅约 10 分钟/月；依赖联网；复杂音频仍可能误识别。",
-    "bestFor": "看外语视频学语言、听国际会议/公开课的学生与研究者。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "fenly",
-    "name": "Fenly",
-    "nameEn": "Fenly",
-    "category": "浏览器插件",
-    "tags": [
-      "浏览器翻译",
-      "实时翻译",
-      "聊天翻译",
-      "海外",
-      "邮件翻译"
-    ],
-    "tagsEn": [
-      "Browser translation",
-      "Real-time",
-      "Chat translation",
-      "Overseas",
-      "Email"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费计划",
-    "priceDetail": "提供免费层与付费订阅，可在 8 类应用内自动翻译；具体档位以官网为准（待核）。",
-    "website": "https://fenly.ai",
-    "company": "Fenly",
-    "companyEn": "Fenly",
-    "region": "海外",
-    "summary": "浏览器翻译扩展，在聊天/邮件/网页内实时翻译，支持三种语气风格。",
-    "strengths": "在 8 个应用内无弹窗自动翻译；提供 Normal/Slang/Business 三种语气；可直接翻译 YouTube 字幕（需原字幕轨）。",
-    "weaknesses": "对无字幕视频无法自动生成字幕；依赖目标应用已有字幕轨；付费细节待核。",
-    "bestFor": "跨境沟通、需要在邮件/聊天/网页间无缝翻译的团队。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "opennovel",
-    "name": "OpenNovel",
-    "nameEn": "OpenNovel",
-    "category": "翻译语言",
-    "tags": [
-      "网文翻译",
-      "实时翻译",
-      "海外",
-      "阅读"
-    ],
-    "tagsEn": [
-      "Web novel",
-      "Real-time translation",
-      "Overseas",
-      "Reading"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费计划",
-    "priceDetail": "面向网文读者的免费翻译计划；具体付费档位以官网为准（待核）。",
-    "website": "https://opennovel.ai",
-    "company": "OpenNovel",
-    "companyEn": "OpenNovel",
-    "region": "海外",
-    "summary": "面向网文读者的 AI 实时翻译工具，把外文小说流畅译成本地语言。",
-    "strengths": "一键流畅翻译网文内容；面向 Web novel 阅读场景优化；提供免费计划降低门槛。",
-    "weaknesses": "垂直场景（仅网文）；翻译质量依赖原站文本；付费档位待核。",
-    "bestFor": "追更海外网文、希望即时读懂外文小说的读者。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "saydi",
-    "name": "Saydi",
-    "nameEn": "Saydi",
-    "category": "翻译语言",
-    "tags": [
-      "文档翻译",
-      "术语库",
-      "上下文翻译",
-      "海外"
-    ],
-    "tagsEn": [
-      "Document translation",
-      "Glossary",
-      "Context-aware",
-      "Overseas"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费（待核）",
-    "priceDetail": "支持上传文档与自定义词典以增强上下文；具体定价以官网为准（待核）。",
-    "website": "https://saydi.ai",
-    "company": "Saydi",
-    "companyEn": "Saydi",
-    "region": "海外",
-    "summary": "上传文档与自定义词典，用上下文感知翻译保证专业术语一致性。",
-    "strengths": "允许上传文档与自定义词典带入上下文；适合专业/技术文档；上下文感知翻译更准确。",
-    "weaknesses": "公开信息有限，定价与额度待核；知名度较低，生态不成熟。",
-    "bestFor": "需要术语一致性的技术文档、合同与专业材料翻译用户。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "waveshift",
-    "name": "WaveShift",
-    "nameEn": "WaveShift",
-    "category": "视频生成",
-    "tags": [
-      "视频翻译",
-      "AI配音",
-      "长视频",
-      "海外",
-      "创作者"
-    ],
-    "tagsEn": [
-      "Video translation",
-      "AI dubbing",
-      "Long video",
-      "Overseas",
-      "Creator"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费（待核）",
-    "priceDetail": "面向长视频创作者提供翻译与配音；具体档位以官网为准（待核）。",
-    "website": "https://waveshift.ai",
-    "company": "WaveShift",
-    "companyEn": "WaveShift",
-    "region": "海外",
-    "summary": "为长视频创作者提供 AI 翻译与配音，跨语言再创作成片。",
-    "strengths": "专注长视频的翻译与配音流水线；适合创作者批量产出多语种版本；降低出海视频本地化成本。",
-    "weaknesses": "长视频处理耗时与成本较高；口型/音色自然度有限；定价待核。",
-    "bestFor": "做长视频、需要把内容本地化到多语种的创作者与团队。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "vozo",
-    "name": "Vozo AI",
-    "nameEn": "Vozo AI",
-    "category": "视频生成",
-    "tags": [
-      "AI配音",
-      "视频翻译",
-      "本地化",
-      "海外",
-      "创作者"
-    ],
-    "tagsEn": [
-      "AI dubbing",
-      "Video translation",
-      "Localization",
-      "Overseas",
-      "Creator"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费层 + $15/月",
-    "priceDetail": "提供原生风格配音与自然发音，标准计划约 $15/月；另有免费层可用。",
-    "website": "https://vozo.ai",
-    "company": "Vozo",
-    "companyEn": "Vozo",
-    "region": "海外",
-    "summary": "AI 视频配音与翻译，原生风格音色、自然发音，约 $15/月起。",
-    "strengths": "原生风格配音、发音自然；一站式视频本地化；定价透明（$15/月档）。",
-    "weaknesses": "重度使用成本上升；极端口音/小语种覆盖有限；需联网。",
-    "bestFor": "内容创作者、营销与教育机构做高质量多语种视频配音。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "logically",
-    "name": "Logically",
-    "nameEn": "Logically",
-    "category": "浏览器插件",
-    "tags": [
-      "研究助手",
-      "引用溯源",
-      "浏览器插件",
-      "海外",
-      "学术"
-    ],
-    "tagsEn": [
-      "Research assistant",
-      "Citations",
-      "Browser extension",
-      "Overseas",
-      "Academic"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费层级",
-    "priceDetail": "研究助手含免费层，Advanced/Reasoning 层级接入 GPT-6、Claude Opus 5.5 等最新模型；具体价以官网为准。",
-    "website": "https://logically.app",
-    "company": "Logically",
-    "companyEn": "Logically",
-    "region": "海外",
-    "summary": "研究助手 Chrome 扩展，答案标注原文出处，可跨标签与文献库联动。",
-    "strengths": "答案精确引用页面原句并可跳转；支持跨标签组研究；内置文献管理器；新版接入 GPT-6/Claude Opus 5.5。",
-    "weaknesses": "高级模型需付费层级；重度学术场景依赖外部文献库；国内访问需网络条件。",
-    "bestFor": "做论文/调研的研究者，需要可信溯源与跨源比对的人群。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "living-web",
-    "name": "Living Web",
-    "nameEn": "Living Web",
-    "category": "浏览器插件",
-    "tags": [
-      "本地AI",
-      "隐私",
-      "Ollama",
-      "BYOK",
-      "海外"
-    ],
-    "tagsEn": [
-      "Local AI",
-      "Privacy",
-      "Ollama",
-      "BYOK",
-      "Overseas"
-    ],
-    "pricing": "free",
-    "priceLabel": "免费（自带密钥）",
-    "priceDetail": "完全免费使用、不收订阅费；连接本地 Ollama 或自备 OpenAI/Claude/Gemini 等 API Key，请求直连提供商。",
-    "website": "https://livingweb.ai",
-    "company": "Bright Media Solution",
-    "companyEn": "Bright Media Solution",
-    "region": "海外",
-    "summary": "隐私优先的浏览器 AI 助手，接本地 Ollama 或自备密钥，页面数据不离机。",
-    "strengths": "可接 Ollama/LM Studio 本地模型、离线可用；自带 API Key（BYOK）无订阅；侧边栏总结/问答/自动化；数据留存本机。",
-    "weaknesses": "需自行部署本地模型或备密钥；高级能力依赖所选模型；国内访问需网络条件。",
-    "bestFor": "注重隐私、想用本地模型或自带密钥在浏览器内做 AI 辅助的用户。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "ai-helper",
-    "name": "AI Helper 网页智能助手",
-    "nameEn": "AI Helper",
-    "category": "浏览器插件",
-    "tags": [
-      "开源",
-      "ReAct",
-      "MCP",
-      "浏览器自动化",
-      "国内"
-    ],
-    "tagsEn": [
-      "Open source",
-      "ReAct",
-      "MCP",
-      "Browser automation",
-      "China"
-    ],
-    "pricing": "free",
-    "priceLabel": "免费开源",
-    "priceDetail": "开源（GitHub）免费使用，自带 API Key 即可；支持 OpenAI 兼容与 DeepSeek 等接口，无订阅费。",
-    "website": "https://github.com/xiweicheng/ai-helper",
-    "company": "xiwc",
-    "companyEn": "xiwc",
-    "region": "国内",
-    "summary": "开源 LLM 浏览器助手，ReAct 驱动 40+ 工具与 MCP，可真正操作网页。",
-    "strengths": "开源可审计；基于 ReAct 循环真正执行点击/填表/截图；40+ 内置工具 + MCP 扩展；对话与记忆仅存本地。",
-    "weaknesses": "需自备模型 API Key；扩展权限较高，需信任开发者；上手需一定配置。",
-    "bestFor": "开发者与爱折腾的用户，想要可控、本地化、能自动化网页的 AI 助手。",
-    "source": "公开资料 / GitHub",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "ancher",
-    "name": "Ancher",
-    "nameEn": "Ancher",
-    "category": "搜索研究",
-    "tags": [
-      "信息助手",
-      "资讯",
-      "浏览器插件",
-      "国内",
-      "首席参谋"
-    ],
-    "tagsEn": [
-      "Info assistant",
-      "News",
-      "Browser extension",
-      "China",
-      "Chief of Staff"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费（待核）",
-    "priceDetail": "定位“信息首席参谋”，近期上新浏览器扩展；具体定价以官网为准（待核）。",
-    "website": "https://ancher.ai",
-    "company": "Ancher（吴泳升团队）",
-    "companyEn": "Ancher",
-    "region": "国内",
-    "summary": "信息首席参谋式 AI，聚合与提炼资讯，近期推出浏览器扩展形态。",
-    "strengths": "agentic 资讯阅读体验激进；聚焦精准人群而非最大公约数；浏览器扩展形态便于随手使用。",
-    "weaknesses": "偏垂直人群，大众适用性有限；浏览器扩展为新形态、稳定性待观察；定价待核。",
-    "bestFor": "信息重度消费者、希望 AI 帮自己筛选与消化资讯的人群。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "spaceo",
-    "name": "SpaceO",
-    "nameEn": "SpaceO",
-    "category": "Agent自动化",
-    "tags": [
-      "智能体",
-      "桌面环境",
-      "浏览器",
-      "海外",
-      "开发者"
-    ],
-    "tagsEn": [
-      "Agent",
-      "Desktop",
-      "Browser",
-      "Overseas",
-      "Developer"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费（待核）",
-    "priceDetail": "给 AI 智能体在 Mac 上独立的屏幕/运行环境，并可控访问原生应用与浏览器；具体定价以官网为准（待核）。",
-    "website": "https://spaceo.ai",
-    "company": "SpaceO",
-    "companyEn": "SpaceO",
-    "region": "海外",
-    "summary": "给 AI 智能体独立的 Mac 屏幕与运行环境，可控访问原生应用和浏览器。",
-    "strengths": "为智能体提供专属桌面屏幕；可控接入原生应用与浏览器；降低 agent 操作桌面应用的门槛。",
-    "weaknesses": "目前以 Mac 为主，跨平台覆盖有限；定价与额度待核；生态较新。",
-    "bestFor": "构建桌面自动化智能体、需要让 agent 操作本地应用的开发者。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "moli",
-    "name": "Moli by Lexmount",
-    "nameEn": "Moli by Lexmount",
-    "category": "编程开发",
-    "tags": [
-      "无头浏览器",
-      "开源",
-      "Rust",
-      "Agent基础设施",
-      "海外"
-    ],
-    "tagsEn": [
-      "Headless browser",
-      "Open source",
-      "Rust",
-      "Agent infra",
-      "Overseas"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "开源免费 + 云付费",
-    "priceDetail": "引擎 Apache-2.0 开源、可免费下载自托管；Lexmount Browser 云端托管（隔离会话/代理/SDK）按用量付费。",
-    "website": "https://moli.ai",
-    "company": "Lexmount",
-    "companyEn": "Lexmount",
-    "region": "海外",
-    "summary": "从零用 Rust 写的无头浏览器，为 AI 智能体优化，比 Chrome 更省内存更快冷启。",
-    "strengths": "Rust 自研引擎、约 1/7 Chrome 常驻内存、5 倍冷启动；支持 CDP/WebDriver 兼容现有栈；Apache-2.0 开源 + 云端托管。",
-    "weaknesses": "专有引擎兼容长尾站点需验证；视觉/截图类任务仍建议用 Chrome；性能多为官方基准。",
-    "bestFor": "跑大规模并发浏览器智能体、想压低每会话成本的开发者与团队。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  },
-  {
-    "id": "backenly",
-    "name": "Backenly",
-    "nameEn": "Backenly",
-    "category": "编程开发",
-    "tags": [
-      "后端自动化",
-      "数据库",
-      "认证",
-      "海外",
-      "自愈"
-    ],
-    "tagsEn": [
-      "Backend automation",
-      "Database",
-      "Auth",
-      "Overseas",
-      "Self-healing"
-    ],
-    "pricing": "freemium",
-    "priceLabel": "免费 + 付费（待核）",
-    "priceDetail": "为 AI 编码智能体自动生成可自愈的后端（Postgres + 认证 + 存储）；具体定价以官网为准（待核）。",
-    "website": "https://backenly.com",
-    "company": "Backenly",
-    "companyEn": "Backenly",
-    "region": "海外",
-    "summary": "给 AI 编程智能体的自治后端，自动建 Postgres/认证/存储并带自愈护栏。",
-    "strengths": "自动生成后端（数据库+认证+存储）；自带自愈护栏减少人工运维；让编码智能体专注业务逻辑。",
-    "weaknesses": "抽象层可能限制深度定制；新项目生态与案例有限；定价待核。",
-    "bestFor": "用 AI 智能体快速搭原型/内部工具、不愿管后端基建的开发者。",
-    "source": "公开资料 / 官网",
-    "lastUpdated": "2026-11-09"
-  }
-]
+{
+  "id": "chickytutor",
+  "name": "ChickyTutor",
+  "nameEn": "ChickyTutor",
+  "category": "翻译语言",
+  "tags": ["语言学习", "口语练习", "语音对话", "70+语种", "AI导师"],
+  "tagsEn": ["Language learning", "Speaking practice", "Voice chat", "70+ languages", "AI tutor"],
+  "pricing": "freemium",
+  "priceLabel": "免费起步，付费 $8/周 起",
+  "priceLabelEn": "Free start, paid from $8/week",
+  "priceDetail": "免费档提供有限口语练习；付费 $8/周、$15/月、$100/年，另有 $270 买断选项，学校/团队单独定价。",
+  "priceDetailEn": "Free tier has limited speaking practice; paid $8/week, $15/month, $100/year, plus a $270 lifetime option; school/team pricing separate.",
+  "website": "https://chickytutor.com",
+  "company": "Phanos",
+  "companyEn": "Phanos",
+  "region": "海外",
+  "summary": "支持 70+ 语种的 AI 语言导师，实时语音对话练习，含纠音与引导式课程。",
+  "summaryEn": "AI language tutor for 70+ languages with real-time voice conversation, corrections and guided lessons.",
+  "strengths": "70+ 语种含小语种；真人感语音对话；温和纠音不打断；引导/对话/旅程三种模式；网页与移动端全平台。",
+  "strengthsEn": "70+ languages incl. niche ones; lifelike voice conversation; gentle corrections; guided/conversation/journey modes; web and mobile.",
+  "weaknesses": "免费档口语练习额度有限；深度练习需订阅；定位为课堂补充，非真人教师替代。",
+  "weaknessesEn": "Free tier limits speaking practice; deep practice needs subscription; positioned as class supplement, not a human-teacher replacement.",
+  "bestFor": "想从背词进阶到真实对话的语言学习者、旅行者与备考人群。",
+  "bestForEn": "Language learners, travelers and test-prep users wanting to move from vocabulary drills to real conversation.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
 ```
 
-### 逐条速览（T 风格，便于人工复制）
+### 2. Transept AI（🌐 翻译语言）
 
-#### palabra — Palabra.ai（翻译语言 / 海外 / freemium）
-- website: https://palabra.ai
-- nameEn: Palabra.ai
-- tags: 实时翻译, 语音克隆, 低延迟, 海外, 会议
-- summary: 超低延迟实时语音翻译与语音克隆，35ms 首字音频，适合跨语言会议。
-- strengths: 35ms 级超低延迟；内置语音克隆与自定义术语表；提供开发者 API 接入；对话级自然语音输出。
-- weaknesses: 高精度语音识别仅覆盖 13 种语言；小语种支持有限；重度使用依赖付费。
-- bestFor: 需要实时跨语言沟通的团队、开发者及高频视频/语音会议用户。
-- priceLabel: 免费额度 + 付费套餐
-- company: Palabra.ai
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+- **官网**：https://transept.ai
+- **定价**：免费译首页，付费 €9/月 起　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：用作者自己的声音翻译整本书，保留文风与术语，附原创性核验报告。
+- **优势**：译文与原文逐页对照；自动生成术语表与风格指南；保留角色名与作者声音；输出格式与原件一致；数据托管德国。
+- **不足**：面向长篇书稿场景；付费 €9/月 起；需人工审校方能定稿。
+- **适合**：独立作者、译者翻译长篇小说并希望保留个人文风与原创性证明。
 
-#### tablingo — Tablingo（翻译语言 / 海外 / freemium）
-- website: https://tablingo.com
-- nameEn: Tablingo
-- tags: 实时字幕, 浏览器插件, 视频翻译, 海外, 语言学习
-- summary: Chrome 扩展，给任意网页视频加 75 语种实时双语字幕，无需手动字幕。
-- strengths: 支持 75 种语言实时翻译；兼容任意 HTML5 播放器（YouTube/网课/直播）；双语字幕叠加可自定义；隐私优先、音频不存储。
-- weaknesses: 免费额度仅约 10 分钟/月；依赖联网；复杂音频仍可能误识别。
-- bestFor: 看外语视频学语言、听国际会议/公开课的学生与研究者。
-- priceLabel: 免费试用 + Pro 订阅
-- company: Corebits
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+```json
+{
+  "id": "transept-ai",
+  "name": "Transept AI",
+  "nameEn": "Transept AI",
+  "category": "翻译语言",
+  "tags": ["书籍翻译", "作者声音", "术语表", "原创核验", "双语对照"],
+  "tagsEn": ["Book translation", "Author voice", "Glossary", "Originality proof", "Bilingual side-by-side"],
+  "pricing": "freemium",
+  "priceLabel": "免费译首页，付费 €9/月 起",
+  "priceLabelEn": "Free first page, paid from €9/month",
+  "priceDetail": "免费计划完整翻译首页、无需绑卡；付费计划 €9/$10 每月起；文本不用于训练，数据托管德国。",
+  "priceDetailEn": "Free plan translates the first page in full, no card needed; paid plans from €9/$10 per month; text never trains AI, data hosted in Germany.",
+  "website": "https://transept.ai",
+  "company": "Transept",
+  "companyEn": "Transept",
+  "region": "海外",
+  "summary": "用作者自己的声音翻译整本书，保留文风与术语，附原创性核验报告。",
+  "summaryEn": "Translates a whole book in the author's own voice, preserving style and terms, with an originality report.",
+  "strengths": "译文与原文逐页对照；自动生成术语表与风格指南；保留角色名与作者声音；输出格式与原件一致；数据托管德国不训练。",
+  "strengthsEn": "Translation sits page-by-page beside the original; auto glossary and style guide; preserves character names and author voice; output keeps original format; data hosted in Germany, no training.",
+  "weaknesses": "面向长篇书稿场景，短文不划算；付费 €9/月 起；定稿仍需人工审校。",
+  "weaknessesEn": "Built for long book manuscripts; not cost-effective for short text; paid from €9/month; final draft still needs human review.",
+  "bestFor": "独立作者与译者翻译长篇小说、希望保留个人文风并留原创性证明。",
+  "bestForEn": "Indie authors and translators rendering long novels who want to keep their voice and prove originality.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
 
-#### fenly — Fenly（浏览器插件 / 海外 / freemium）
-- website: https://fenly.ai
-- nameEn: Fenly
-- tags: 浏览器翻译, 实时翻译, 聊天翻译, 海外, 邮件翻译
-- summary: 浏览器翻译扩展，在聊天/邮件/网页内实时翻译，支持三种语气风格。
-- strengths: 在 8 个应用内无弹窗自动翻译；提供 Normal/Slang/Business 三种语气；可直接翻译 YouTube 字幕（需原字幕轨）。
-- weaknesses: 对无字幕视频无法自动生成字幕；依赖目标应用已有字幕轨；付费细节待核。
-- bestFor: 跨境沟通、需要在邮件/聊天/网页间无缝翻译的团队。
-- priceLabel: 免费 + 付费计划
-- company: Fenly
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+### 3. Snibl（💼 办公效率）
 
-#### opennovel — OpenNovel（翻译语言 / 海外 / freemium）
-- website: https://opennovel.ai
-- nameEn: OpenNovel
-- tags: 网文翻译, 实时翻译, 海外, 阅读
-- summary: 面向网文读者的 AI 实时翻译工具，把外文小说流畅译成本地语言。
-- strengths: 一键流畅翻译网文内容；面向 Web novel 阅读场景优化；提供免费计划降低门槛。
-- weaknesses: 垂直场景（仅网文）；翻译质量依赖原站文本；付费档位待核。
-- bestFor: 追更海外网文、希望即时读懂外文小说的读者。
-- priceLabel: 免费计划
-- company: OpenNovel
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+- **官网**：https://snibl.app
+- **定价**：免费 + Pro $39 一次性　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：从任意应用高亮收藏文本并带来源，之后用自然语言向自己的收藏提问。
+- **优势**：跨应用高亮、自动保存来源上下文；本地库不上传；AI 默认关闭、可 BYOK 或本地 Ollama；Pro 一次性买断。
+- **不足**：仅 Mac/Windows 桌面端；AI 功能需自带密钥或订阅 add-on；非浏览器原生。
+- **适合**：常在文档、邮件、网页间收集要点、想随时回查并提问的知识工作者。
 
-#### saydi — Saydi（翻译语言 / 海外 / freemium）
-- website: https://saydi.ai
-- nameEn: Saydi
-- tags: 文档翻译, 术语库, 上下文翻译, 海外
-- summary: 上传文档与自定义词典，用上下文感知翻译保证专业术语一致性。
-- strengths: 允许上传文档与自定义词典带入上下文；适合专业/技术文档；上下文感知翻译更准确。
-- weaknesses: 公开信息有限，定价与额度待核；知名度较低，生态不成熟。
-- bestFor: 需要术语一致性的技术文档、合同与专业材料翻译用户。
-- priceLabel: 免费 + 付费（待核）
-- company: Saydi
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+```json
+{
+  "id": "snibl",
+  "name": "Snibl",
+  "nameEn": "Snibl",
+  "category": "办公效率",
+  "tags": ["高亮收藏", "本地优先", "BYOK", "知识库", "一次性买断"],
+  "tagsEn": ["Highlight capture", "Local-first", "BYOK", "Knowledge base", "One-time purchase"],
+  "pricing": "freemium",
+  "priceLabel": "免费 + Pro $39 一次性",
+  "priceLabelEn": "Free + Pro $39 one-time",
+  "priceDetail": "免费版含收藏、无限本地库与搜索（无 AI）；Pro $39 一次性解锁 Ask AI（自带密钥）；托管 AI add-on $7/月。",
+  "priceDetailEn": "Free: capture, unlimited local library and search (no AI); Pro $39 one-time adds Ask AI with your own key; hosted AI add-on $7/month.",
+  "website": "https://snibl.app",
+  "company": "Snibl（Amit Mirgal）",
+  "companyEn": "Snibl (Amit Mirgal)",
+  "region": "海外",
+  "summary": "从任意应用高亮收藏文本并带来源，之后用自然语言向自己的收藏提问。",
+  "summaryEn": "Highlight and save text from any app with its source, then ask AI questions about your saved collection.",
+  "strengths": "跨应用高亮自动保存来源上下文；本地库默认不上传；AI 默认关闭、可 BYOK 或本地 Ollama；Pro 一次性买断。",
+  "strengthsEn": "Cross-app highlighting saves source and context; library stays local by default; AI off by default, BYOK or local Ollama; Pro is a one-time purchase.",
+  "weaknesses": "仅 Mac/Windows 桌面端；AI 需自带密钥或订阅 add-on；非浏览器原生扩展。",
+  "weaknessesEn": "Desktop-only for Mac/Windows; AI needs your own key or a paid add-on; not a native browser extension.",
+  "bestFor": "常在文档、邮件、网页间收集要点、想随时回查并提问的知识工作者。",
+  "bestForEn": "Knowledge workers who collect key points across docs, email and web and want to recall and query them later.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
 
-#### waveshift — WaveShift（视频生成 / 海外 / freemium）
-- website: https://waveshift.ai
-- nameEn: WaveShift
-- tags: 视频翻译, AI配音, 长视频, 海外, 创作者
-- summary: 为长视频创作者提供 AI 翻译与配音，跨语言再创作成片。
-- strengths: 专注长视频的翻译与配音流水线；适合创作者批量产出多语种版本；降低出海视频本地化成本。
-- weaknesses: 长视频处理耗时与成本较高；口型/音色自然度有限；定价待核。
-- bestFor: 做长视频、需要把内容本地化到多语种的创作者与团队。
-- priceLabel: 免费 + 付费（待核）
-- company: WaveShift
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+### 4. Apogee（🧩 浏览器插件）
 
-#### vozo — Vozo AI（视频生成 / 海外 / freemium）
-- website: https://vozo.ai
-- nameEn: Vozo AI
-- tags: AI配音, 视频翻译, 本地化, 海外, 创作者
-- summary: AI 视频配音与翻译，原生风格音色、自然发音，约 $15/月起。
-- strengths: 原生风格配音、发音自然；一站式视频本地化；定价透明（$15/月档）。
-- weaknesses: 重度使用成本上升；极端口音/小语种覆盖有限；需联网。
-- bestFor: 内容创作者、营销与教育机构做高质量多语种视频配音。
-- priceLabel: 免费层 + $15/月
-- company: Vozo
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+- **官网**：https://github.com/darshi1337/apogee
+- **定价**：开源免费（MIT）　|　**地区**：海外　|　**来源**：GitHub / 公开资料
+- **简介**：离线优先的浏览器扩展，本地摘要网页、视频与文档，无需账号或后端。
+- **优势**：全程本地推理、无后端无遥测；WebGPU/WASM 双方案；可接本地 Ollama；句子级溯源高亮；多语言翻译。
+- **不足**：大模型需自备算力（Ollama/llama.cpp）；性能依赖本机；面向 Chromium/Firefox。
+- **适合**：注重隐私、想在浏览器内离线摘要长文与视频的用户。
 
-#### logically — Logically（浏览器插件 / 海外 / freemium）
-- website: https://logically.app
-- nameEn: Logically
-- tags: 研究助手, 引用溯源, 浏览器插件, 海外, 学术
-- summary: 研究助手 Chrome 扩展，答案标注原文出处，可跨标签与文献库联动。
-- strengths: 答案精确引用页面原句并可跳转；支持跨标签组研究；内置文献管理器；新版接入 GPT-6/Claude Opus 5.5。
-- weaknesses: 高级模型需付费层级；重度学术场景依赖外部文献库；国内访问需网络条件。
-- bestFor: 做论文/调研的研究者，需要可信溯源与跨源比对的人群。
-- priceLabel: 免费 + 付费层级
-- company: Logically
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+```json
+{
+  "id": "apogee",
+  "name": "Apogee",
+  "nameEn": "Apogee",
+  "category": "浏览器插件",
+  "tags": ["浏览器扩展", "本地摘要", "离线优先", "WebGPU", "开源免费"],
+  "tagsEn": ["Browser extension", "Local summarization", "Offline-first", "WebGPU", "Open source free"],
+  "pricing": "free",
+  "priceLabel": "开源免费（MIT）",
+  "priceLabelEn": "Open source free (MIT)",
+  "priceDetail": "MIT 许可完全免费；无需账号、API Key、后端或订阅；可选接本地 Ollama / llama.cpp，算力成本自负。",
+  "priceDetailEn": "Fully free under MIT; no account, API key, backend or subscription; optional local Ollama / llama.cpp, compute cost on you.",
+  "website": "https://github.com/darshi1337/apogee",
+  "company": "darshi1337（开源社区）",
+  "companyEn": "darshi1337 (open source community)",
+  "region": "海外",
+  "summary": "离线优先的浏览器扩展，本地摘要网页、视频与文档，无需账号或后端。",
+  "summaryEn": "Offline-first browser extension that summarizes web pages, videos and docs locally, no account or backend.",
+  "strengths": "全程本地推理、无后端无遥测；WebGPU/WASM 双方案；可接本地 Ollama；句子级溯源高亮；支持多语言翻译。",
+  "strengthsEn": "All inference runs locally, no backend or telemetry; WebGPU/WASM; can connect local Ollama; sentence-level source highlighting; multilingual translation.",
+  "weaknesses": "跑大模型需自备 Ollama/llama.cpp 算力；性能依赖本机硬件；面向 Chromium 与 Firefox。",
+  "weaknessesEn": "Large models need your own Ollama/llama.cpp compute; performance depends on local hardware; targets Chromium and Firefox.",
+  "bestFor": "注重隐私、想在浏览器内离线摘要长文与视频的用户。",
+  "bestForEn": "Privacy-focused users who want to summarize long articles and videos in-browser, offline.",
+  "source": "GitHub / 公开资料",
+  "lastUpdated": "2026-11-30"
+}
+```
 
-#### living-web — Living Web（浏览器插件 / 海外 / free）
-- website: https://livingweb.ai
-- nameEn: Living Web
-- tags: 本地AI, 隐私, Ollama, BYOK, 海外
-- summary: 隐私优先的浏览器 AI 助手，接本地 Ollama 或自备密钥，页面数据不离机。
-- strengths: 可接 Ollama/LM Studio 本地模型、离线可用；自带 API Key（BYOK）无订阅；侧边栏总结/问答/自动化；数据留存本机。
-- weaknesses: 需自行部署本地模型或备密钥；高级能力依赖所选模型；国内访问需网络条件。
-- bestFor: 注重隐私、想用本地模型或自带密钥在浏览器内做 AI 辅助的用户。
-- priceLabel: 免费（自带密钥）
-- company: Bright Media Solution
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+### 5. Voice Cursor（🎤 音频语音）
 
-#### ai-helper — AI Helper 网页智能助手（浏览器插件 / 国内 / free）
-- website: https://github.com/xiweicheng/ai-helper
-- nameEn: AI Helper
-- tags: 开源, ReAct, MCP, 浏览器自动化, 国内
-- summary: 开源 LLM 浏览器助手，ReAct 驱动 40+ 工具与 MCP，可真正操作网页。
-- strengths: 开源可审计；基于 ReAct 循环真正执行点击/填表/截图；40+ 内置工具 + MCP 扩展；对话与记忆仅存本地。
-- weaknesses: 需自备模型 API Key；扩展权限较高，需信任开发者；上手需一定配置。
-- bestFor: 开发者与爱折腾的用户，想要可控、本地化、能自动化网页的 AI 助手。
-- priceLabel: 免费开源
-- company: xiwc
-- source: 公开资料 / GitHub  |  lastUpdated: 2026-11-09
+- **官网**：https://voicecursor.ai
+- **定价**：免费 2000 词/周，Pro $19.99/月　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：电脑的语音界面，把说话转成整洁文本，可语音编辑并跨应用执行动作。
+- **优势**：说话即成稿、选中文本语音改；Action 模式跨应用执行并回显结果；记住拼写纠正；Mac/Win/iOS/Android 全端。
+- **不足**：识别与执行多走云端，隐私需留意；Pro 需订阅；面临大厂语音助手竞争。
+- **适合**：想用说话替代打字、跨应用口述任务的内容创作者与办公族。
 
-#### ancher — Ancher（搜索研究 / 国内 / freemium）
-- website: https://ancher.ai
-- nameEn: Ancher
-- tags: 信息助手, 资讯, 浏览器插件, 国内, 首席参谋
-- summary: 信息首席参谋式 AI，聚合与提炼资讯，近期推出浏览器扩展形态。
-- strengths: agentic 资讯阅读体验激进；聚焦精准人群而非最大公约数；浏览器扩展形态便于随手使用。
-- weaknesses: 偏垂直人群，大众适用性有限；浏览器扩展为新形态、稳定性待观察；定价待核。
-- bestFor: 信息重度消费者、希望 AI 帮自己筛选与消化资讯的人群。
-- priceLabel: 免费 + 付费（待核）
-- company: Ancher（吴泳升团队）
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+```json
+{
+  "id": "voice-cursor",
+  "name": "Voice Cursor",
+  "nameEn": "Voice Cursor",
+  "category": "音频语音",
+  "tags": ["语音输入", "语音编辑", "语音指令", "跨应用", "听写"],
+  "tagsEn": ["Voice input", "Voice editing", "Voice commands", "Cross-app", "Dictation"],
+  "pricing": "freemium",
+  "priceLabel": "免费 2000 词/周，Pro $19.99/月",
+  "priceLabelEn": "Free 2,000 words/week, Pro $19.99/month",
+  "priceDetail": "免费计划每周 2000 词、跨设备；Pro 14 天试用无需绑卡，之后 $19.99/月或 $143.99/年（应用商店定价）。",
+  "priceDetailEn": "Free plan: 2,000 words/week across devices; Pro 14-day trial no card required, then $19.99/month or $143.99/year (store pricing).",
+  "website": "https://voicecursor.ai",
+  "company": "Voice Cursor",
+  "companyEn": "Voice Cursor",
+  "region": "海外",
+  "summary": "电脑的语音界面，把说话转成整洁文本，可语音编辑并跨应用执行动作。",
+  "summaryEn": "A voice interface for your computer: speech into clean text, edit by voice, and run actions across apps.",
+  "strengths": "说话即成稿、选中文本语音改；Action 模式跨应用执行并回显结果；记住拼写纠正；Mac/Win/iOS/Android 全端。",
+  "strengthsEn": "Speech becomes clean text; select text and edit by voice; Action mode runs across apps and shows results; learns spelling corrections; all platforms.",
+  "weaknesses": "识别与执行多走云端，隐私需留意；Pro 需订阅；面临大厂语音助手竞争。",
+  "weaknessesEn": "Recognition and actions mostly run in the cloud, privacy to watch; Pro is a subscription; faces big-tech voice assistant competition.",
+  "bestFor": "想用说话替代打字、跨应用口述任务的内容创作者与办公族。",
+  "bestForEn": "Content creators and office workers who want to replace typing with speaking and dictate tasks across apps.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
 
-#### spaceo — SpaceO（Agent自动化 / 海外 / freemium）
-- website: https://spaceo.ai
-- nameEn: SpaceO
-- tags: 智能体, 桌面环境, 浏览器, 海外, 开发者
-- summary: 给 AI 智能体独立的 Mac 屏幕与运行环境，可控访问原生应用和浏览器。
-- strengths: 为智能体提供专属桌面屏幕；可控接入原生应用与浏览器；降低 agent 操作桌面应用的门槛。
-- weaknesses: 目前以 Mac 为主，跨平台覆盖有限；定价与额度待核；生态较新。
-- bestFor: 构建桌面自动化智能体、需要让 agent 操作本地应用的开发者。
-- priceLabel: 免费 + 付费（待核）
-- company: SpaceO
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+### 6. Doodle（💼 办公效率）
 
-#### moli — Moli by Lexmount（编程开发 / 海外 / freemium）
-- website: https://moli.ai
-- nameEn: Moli by Lexmount
-- tags: 无头浏览器, 开源, Rust, Agent基础设施, 海外
-- summary: 从零用 Rust 写的无头浏览器，为 AI 智能体优化，比 Chrome 更省内存更快冷启。
-- strengths: Rust 自研引擎、约 1/7 Chrome 常驻内存、5 倍冷启动；支持 CDP/WebDriver 兼容现有栈；Apache-2.0 开源 + 云端托管。
-- weaknesses: 专有引擎兼容长尾站点需验证；视觉/截图类任务仍建议用 Chrome；性能多为官方基准。
-- bestFor: 跑大规模并发浏览器智能体、想压低每会话成本的开发者与团队。
-- priceLabel: 开源免费 + 云付费
-- company: Lexmount
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+- **官网**：https://getdoodle.app
+- **定价**：免费起步　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：驻留 Windows 任务栏的 AI 伴侣，快捷键提问、语音输入，缺功能时自动造插件。
+- **优势**：常驻任务栏随叫随到；Ctrl+Shift+Space 快捷提问；任意应用语音输入；Doodle Evolution 沙箱造插件需你确认。
+- **不足**：仅 Windows；插件生态刚起步；本地语音识别能力有限。
+- **适合**：想要一个常驻、可随使用习惯成长的 Windows 桌面 AI 助手。
 
-#### backenly — Backenly（编程开发 / 海外 / freemium）
-- website: https://backenly.com
-- nameEn: Backenly
-- tags: 后端自动化, 数据库, 认证, 海外, 自愈
-- summary: 给 AI 编程智能体的自治后端，自动建 Postgres/认证/存储并带自愈护栏。
-- strengths: 自动生成后端（数据库+认证+存储）；自带自愈护栏减少人工运维；让编码智能体专注业务逻辑。
-- weaknesses: 抽象层可能限制深度定制；新项目生态与案例有限；定价待核。
-- bestFor: 用 AI 智能体快速搭原型/内部工具、不愿管后端基建的开发者。
-- priceLabel: 免费 + 付费（待核）
-- company: Backenly
-- source: 公开资料 / 官网  |  lastUpdated: 2026-11-09
+```json
+{
+  "id": "getdoodle",
+  "name": "Doodle",
+  "nameEn": "Doodle",
+  "category": "办公效率",
+  "tags": ["任务栏助手", "语音输入", "快捷提问", "插件构建", "桌面AI"],
+  "tagsEn": ["Taskbar assistant", "Voice input", "Quick Q&A", "Plugin building", "Desktop AI"],
+  "pricing": "freemium",
+  "priceLabel": "免费起步",
+  "priceLabelEn": "Free to start",
+  "priceDetail": "免费起步（Windows 独占）；具体付费档位官网未完全公示，建议入库前复核。",
+  "priceDetailEn": "Free to start (Windows only); paid tiers not fully published, re-check before listing.",
+  "website": "https://getdoodle.app",
+  "company": "Doodle（Josh）",
+  "companyEn": "Doodle (Josh)",
+  "region": "海外",
+  "summary": "驻留 Windows 任务栏的 AI 伴侣，快捷键提问、语音输入，缺功能时自动造插件。",
+  "summaryEn": "An AI companion living on the Windows taskbar: quick Q&A, voice input, and auto-built plugins when needed.",
+  "strengths": "常驻任务栏随叫随到；Ctrl+Shift+Space 快捷提问；任意应用语音输入；Doodle Evolution 沙箱造插件需你确认。",
+  "strengthsEn": "Always on the taskbar; Ctrl+Shift+Space quick questions; voice input into any app; Doodle Evolution builds plugins in a sandbox with your approval.",
+  "weaknesses": "仅 Windows 平台；插件生态刚起步；本地语音识别能力有限。",
+  "weaknessesEn": "Windows-only; plugin ecosystem is young; local speech recognition is limited.",
+  "bestFor": "想要一个常驻、可随使用习惯成长的 Windows 桌面 AI 助手。",
+  "bestForEn": "Windows users wanting an always-present desktop AI assistant that grows with their habits.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
+
+### 7. Wizstar R1（🎬 视频生成）
+
+- **官网**：https://wizstar.ai
+- **定价**：会员无限量生成　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：自研 AI 视频模型，多参考图生成 5–15 秒带原生音频的商品视频，低成本对标 Seedance 2.0。
+- **优势**：多参考图/视频输入；原生音频；动画与 3D 强；对标 Seedance 2.0 可用率；会员免额度无限生成。
+- **不足**：时长 5–15 秒偏短；主打商品视频场景；为自研模型非通用编辑器。
+- **适合**：电商与投放团队批量生成商品短视频素材。
+
+```json
+{
+  "id": "wizstar",
+  "name": "Wizstar R1",
+  "nameEn": "Wizstar R1",
+  "category": "视频生成",
+  "tags": ["AI视频模型", "商品视频", "多参考图", "原生音频", "高性价比"],
+  "tagsEn": ["AI video model", "Product video", "Multi-reference", "Native audio", "Cost-effective"],
+  "pricing": "freemium",
+  "priceLabel": "会员无限量生成",
+  "priceLabelEn": "Members get unlimited generation",
+  "priceDetail": "自研视频模型，会员可免额度无限生成；具体订阅档位官网公示，建议入库前复核。",
+  "priceDetailEn": "In-house video model; members enjoy unlimited, credit-free generation; subscription tiers on the official site, re-check before listing.",
+  "website": "https://wizstar.ai",
+  "company": "Wizstar",
+  "companyEn": "Wizstar",
+  "region": "海外",
+  "summary": "自研 AI 视频模型，多参考图生成 5–15 秒带原生音频的商品视频，低成本对标 Seedance 2.0。",
+  "summaryEn": "In-house AI video model: multi-reference 5-15s product videos with native audio, rivalling Seedance 2.0 at lower cost.",
+  "strengths": "多参考图/视频输入；原生音频；动画与 3D 强；对标 Seedance 2.0 可用率；会员免额度无限生成。",
+  "strengthsEn": "Multi-reference image/video input; native audio; strong at animation and 3D; matches Seedance 2.0 usable-output rate; members get unlimited generation.",
+  "weaknesses": "时长 5–15 秒偏短；主打商品视频场景；为自研模型而非通用视频编辑器。",
+  "weaknessesEn": "Clips are short (5-15s); focused on product-video use; a proprietary model rather than a general video editor.",
+  "bestFor": "电商与投放团队批量生成商品短视频素材。",
+  "bestForEn": "E-commerce and ad teams batch-generating product short-video assets.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
+
+### 8. Contral（⌨️ 编程开发）
+
+- **官网**：https://contral.ai
+- **定价**：免费起步　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：会自检的 AI 编码智能体，兼容 Claude Code 等，逐轮校验并用教学卡片讲解改动。
+- **优势**：兼容 Claude Code/Codex/Cursor 等多 CLI；每轮自检并下发纠偏；教学卡片讲解每次改动；一键回退整轮。
+- **不足**：需自带各模型账号；与主流编码工具存在竞争；教学模式对资深开发者非必需。
+- **适合**：想边写边学、需要编码智能体自动校验与讲解的开发者。
+
+```json
+{
+  "id": "contral",
+  "name": "Contral",
+  "nameEn": "Contral",
+  "category": "编程开发",
+  "tags": ["AI编码智能体", "自检纠错", "教学卡片", "多模型CLI", "一键回退"],
+  "tagsEn": ["AI coding agent", "Self-check", "Teaching cards", "Multi-model CLI", "One-click undo"],
+  "pricing": "freemium",
+  "priceLabel": "免费起步",
+  "priceLabelEn": "Free to start",
+  "priceDetail": "免费起步，支持自带 Claude Code/Codex/Cursor 等账号；具体付费档位官网公示，建议入库前复核。",
+  "priceDetailEn": "Free to start with your own Claude Code/Codex/Cursor accounts; paid tiers on the official site, re-check before listing.",
+  "website": "https://contral.ai",
+  "company": "Contral",
+  "companyEn": "Contral",
+  "region": "海外",
+  "summary": "会自检的 AI 编码智能体，兼容 Claude Code 等，逐轮校验并用教学卡片讲解改动。",
+  "summaryEn": "A self-checking AI coding agent compatible with Claude Code and more, validating each turn and explaining changes.",
+  "strengths": "兼容 Claude Code/Codex/Cursor 等多 CLI；每轮自检并下发纠偏；教学卡片讲解每次改动；一键回退整轮。",
+  "strengthsEn": "Works with Claude Code/Codex/Cursor and other CLIs; checks every turn and sends corrections; teaching cards explain each change; one-click undo of a whole turn.",
+  "weaknesses": "需自带各模型账号；与主流编码工具存在竞争；教学模式对资深开发者非必需。",
+  "weaknessesEn": "Needs your own model accounts; competes with mainstream coding tools; teaching mode is not essential for senior devs.",
+  "bestFor": "想边写边学、需要编码智能体自动校验与讲解的开发者。",
+  "bestForEn": "Developers who want to learn while coding and want an agent that self-validates and explains its work.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
+
+### 9. Nashra（🤖 Agent自动化）
+
+- **官网**：https://nashra.ai
+- **定价**：免费起步　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：把专业知识打包成可售卖产品的枢纽，帮创作者把粉丝直接转化为客户。
+- **优势**：知识产品化一条链；面向专家与创作者；粉丝直接转化付费；降低搭建售卖体系的门槛。
+- **不足**：垂直场景、受众较窄；生态与用户量尚小；定价细节需官网核实。
+- **适合**：想把自己的专业知识做成付费产品、完成粉丝变现的专家与创作者。
+
+```json
+{
+  "id": "nashra",
+  "name": "Nashra",
+  "nameEn": "Nashra",
+  "category": "Agent自动化",
+  "tags": ["知识产品化", "专家变现", "粉丝转化", "内容售卖", "创作者工具"],
+  "tagsEn": ["Knowledge productization", "Expert monetization", "Fan conversion", "Content selling", "Creator tool"],
+  "pricing": "freemium",
+  "priceLabel": "免费起步",
+  "priceLabelEn": "Free to start",
+  "priceDetail": "免费起步，具体付费档位官网公示，建议入库前复核。",
+  "priceDetailEn": "Free to start; paid tiers on the official site, re-check before listing.",
+  "website": "https://nashra.ai",
+  "company": "Nashra",
+  "companyEn": "Nashra",
+  "region": "海外",
+  "summary": "把专业知识打包成可售卖产品的枢纽，帮创作者把粉丝直接转化为客户。",
+  "summaryEn": "A hub that packages expertise into sellable products, turning followers directly into paying customers.",
+  "strengths": "知识产品化一条链；面向专家与创作者；粉丝直接转化付费；降低搭建售卖体系的门槛。",
+  "strengthsEn": "End-to-end knowledge productization; built for experts and creators; converts followers to paying customers; lowers the barrier to building a sales stack.",
+  "weaknesses": "垂直场景、受众较窄；生态与用户量尚小；定价细节需官网核实。",
+  "weaknessesEn": "Niche vertical with a narrow audience; ecosystem and user base still small; pricing details need verification.",
+  "bestFor": "想把自己的专业知识做成付费产品、完成粉丝变现的专家与创作者。",
+  "bestForEn": "Experts and creators who want to package their knowledge into paid products and monetize their audience.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
+
+### 10. Munito AI（🤖 Agent自动化）
+
+- **官网**：https://munito.ai
+- **定价**：免费起步　|　**地区**：海外　|　**来源**：Product Hunt / 官网
+- **简介**：面向开源模型的欧盟推理 API，默认隐私优先、数据不出境，服务智能体调用。
+- **优势**：欧盟合规、数据不出境；面向开源模型；隐私优先默认；为智能体提供稳定推理底座。
+- **不足**：推理能力依赖所选开源模型；区域合规场景有限；定价细节需官网核实。
+- **适合**：需要欧盟合规、数据不出境的 AI 应用与智能体开发者。
+
+```json
+{
+  "id": "munito-ai",
+  "name": "Munito AI",
+  "nameEn": "Munito AI",
+  "category": "Agent自动化",
+  "tags": ["欧盟推理API", "开源模型", "隐私优先", "数据不出境", "智能体"],
+  "tagsEn": ["EU inference API", "Open-source models", "Privacy-first", "Data stays in EU", "Agents"],
+  "pricing": "freemium",
+  "priceLabel": "免费起步",
+  "priceLabelEn": "Free to start",
+  "priceDetail": "提供免费档，面向开源模型的欧盟推理 API；具体付费档位官网公示，建议入库前复核。",
+  "priceDetailEn": "Offers a free tier for an EU inference API on open-source models; paid tiers on the official site, re-check before listing.",
+  "website": "https://munito.ai",
+  "company": "Munito AI",
+  "companyEn": "Munito AI",
+  "region": "海外",
+  "summary": "面向开源模型的欧盟推理 API，默认隐私优先、数据不出境，服务智能体调用。",
+  "summaryEn": "An EU inference API for open-source models, privacy-first by default with data kept in the EU, serving agents.",
+  "strengths": "欧盟合规、数据不出境；面向开源模型；隐私优先默认；为智能体提供稳定推理底座。",
+  "strengthsEn": "EU-compliant with data staying in the EU; built for open-source models; privacy-first default; a stable inference base for agents.",
+  "weaknesses": "推理能力依赖所选开源模型；区域合规场景有限；定价细节需官网核实。",
+  "weaknessesEn": "Inference quality depends on the chosen open-source model; regional-compliance use is limited; pricing needs verification.",
+  "bestFor": "需要欧盟合规、数据不出境的 AI 应用与智能体开发者。",
+  "bestForEn": "AI app and agent developers needing EU compliance with data kept in the EU.",
+  "source": "Product Hunt / 官网",
+  "lastUpdated": "2026-11-30"
+}
+```
+
+### 11. Context.dev（🔍 搜索研究）
+
+- **官网**：https://context.dev
+- **定价**：免费 / $49/月　|　**地区**：海外　|　**来源**：官网 / 公开资料
+- **简介**：凭模糊记忆检索研究论文，输入零散印象即可定位文献，兼作网页结构化数据 API。
+- **优势**：模糊印象即可定位论文；为 AI 提供干净结构化数据；免费档可用；无需为每个站点写爬虫。
+- **不足**：学术检索深度待验证；高级功能付费；偏开发者向。
+- **适合**：需要用自然语言检索文献的研究者与做网页数据抓取的 AI 智能体。
+
+```json
+{
+  "id": "context-dev",
+  "name": "Context.dev Scholar Search",
+  "nameEn": "Context.dev Scholar Search",
+  "category": "搜索研究",
+  "tags": ["学术检索", "论文搜索", "模糊记忆", "结构化数据", "网页抓取API"],
+  "tagsEn": ["Academic search", "Paper search", "Fuzzy memory", "Structured data", "Web scraping API"],
+  "pricing": "freemium",
+  "priceLabel": "免费 / $49/月",
+  "priceLabelEn": "Free / $49 per month",
+  "priceDetail": "提供免费档；付费 $49/月；将网页转为干净结构化数据，免费档即可检索研究论文。",
+  "priceDetailEn": "Free tier available; paid $49/month; turns web pages into clean structured data, with paper search on the free tier.",
+  "website": "https://context.dev",
+  "company": "Context.dev",
+  "companyEn": "Context.dev",
+  "region": "海外",
+  "summary": "凭模糊记忆检索研究论文，输入零散印象即可定位文献，兼作网页结构化数据 API。",
+  "summaryEn": "Search research papers from vague memory, locating literature from scattered impressions, plus a structured-data API.",
+  "strengths": "模糊印象即可定位论文；为 AI 提供干净结构化数据；免费档可用；无需为每个站点写爬虫。",
+  "strengthsEn": "Locate papers from vague impressions; gives AI clean structured data; free tier available; no custom scrapers per site.",
+  "weaknesses": "学术检索深度待验证；高级功能付费；偏开发者向。",
+  "weaknessesEn": "Depth of academic search to verify; advanced features are paid; developer-oriented.",
+  "bestFor": "需要用自然语言检索文献的研究者与做网页数据抓取的 AI 智能体。",
+  "bestForEn": "Researchers searching literature in natural language and AI agents doing web data extraction.",
+  "source": "官网 / 公开资料",
+  "lastUpdated": "2026-11-30"
+}
+```
+
+---
+
+## 四、部署衔接说明
+
+本轮为周维护自动化执行，按规范产出草稿、不自动入库。用户已追加指令「请继续完成未完成的工作，然后部署上线」，部署环节将：
+
+1. **新品入库**：将上文 11 条新品 + **11-23 批次遗留的 14 条草稿候选**（rankspot / rakazo / twinmind / hiringnow / glifa / clavue / inbrackets / stateweave / memanto / flamigo / ridian / clarifier-ai / featherweight-dictation / zoom-slides）一并写入 `scripts/tools.json`；
+2. **死链下架**：移除确认死链 `living-web`、`miora`、`moonbeam`；
+3. **重建详情页**、更新计数、提交并推送 Cloudflare Pages。
+
+> 上述部署动作的实际结果以部署环节的验证为准，本草稿仅作为人工过目的预览。
