@@ -2,6 +2,55 @@
  * AI家AI户 · 每日AI资讯数据
  * 结构：每个元素为 { date, display, weekday, items:[ {title,url,summary,source} ] }，整体赋值给 window.AIHomeNews = [
 {
+    "date": "2026-12-01",
+    "display": "12月1日",
+    "weekday": "周二",
+    "items": [
+        {
+            "title": "阶跃星辰发布旗舰模型 Step 5：智能指数40分，Token效率国产第一",
+            "url": "https://news.qq.com/rain/a/20261201A06T2800",
+            "summary": "Artificial Analysis 综合智能指数达40分，输出Token减38%、API成本降36%，即日起多平台开放使用。",
+            "source": "腾讯新闻"
+        },
+        {
+            "title": "Anthropic 推迟下一代模型训练至少六周，设14天AI自我改进等待期",
+            "url": "https://news.qq.com/rain/a/20261201A0586I00",
+            "summary": "阿莫代伊称预训练推迟至明年1月，新模型训练后须等14天，不得立即用于提升下一代AI能力。",
+            "source": "腾讯新闻"
+        },
+        {
+            "title": "OpenAI 提出超智能安全原则：设共同能力上限，保障措施先行",
+            "url": "https://finance.sina.cn/2026-12-01/detail-inkaqvsk7484609.d.html",
+            "summary": "提出可演进能力上限、跨越阈值前须证明保障充分，称宁愿永不构建超级智能也不交出人类掌控权。",
+            "source": "新浪财经"
+        },
+        {
+            "title": "商务部、海关总署对部分腿式机器人相关物项实施出口管制",
+            "url": "https://www.cnr.cn/jingji/ycbd/20261201/t20261201_527888561.shtml",
+            "summary": "针对高性能四足机器人及关键部件，12月29日起施行；人形机器人不在管制范围，聚焦军民两用风险。",
+            "source": "央广网"
+        },
+        {
+            "title": "科技部发布《智能机器人研发伦理指引》，明确五项基本原则",
+            "url": "https://thinktank.cnfin.com/yxyyj-lb/detail/20261201/4502552_1.html",
+            "summary": "首个国家层面智能机器人研发伦理指引，强调以人为本、安全可控、人类监督与易识别身份标识。",
+            "source": "新华每日重点信息"
+        },
+        {
+            "title": "字节发布音频创作模型 Seed Audio 1.5：支持视频参考与音频分轨",
+            "url": "https://flash.jin10.com/detail/20261201074320703800",
+            "summary": "单次生成延长至6分钟，可分轨输出人声、音效与环境声，已接入即梦、剪映，API本周上线。",
+            "source": "金十数据"
+        },
+        {
+            "title": "英伟达要求海外AI云核验芯片位置，合规工具已覆盖超10万块GPU",
+            "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjA2MDAyOA==&mid=2247487385&idx=1&sn=44aa590ca8205e64b900857ecb279c81&chksm=cf1f47eabc4d5b3997f466b99e4314777792054757ba6331509d2d06478c0d38e12cd28c6629#rd",
+            "summary": "扩大出口管制合规计划，要求海外新兴云服务商核验AI芯片身份与部署位置，供BIS审计核实。",
+            "source": "财新（AI Signal 编译）"
+        }
+    ]
+},
+{
     "date": "2026-11-25",
     "display": "11月25日",
     "weekday": "周三",
@@ -657,207 +706,6 @@
             "url": "https://news.cctv.com/2026/10/19/ARTIi9YD7LPE6bjGmyAVYGAG261019.shtml",
             "summary": "商务部等9部门发布“科技兴商”18条举措，加速脑机接口、具身智能等前沿成果市场化。",
             "source": "央视网"
-        }
-    ]
-},
-{
-    "date": "2026-10-16",
-    "display": "10月16日",
-    "weekday": "周五",
-    "items": [
-        {
-            "title": "Meta 发布 Muse Spark Open 开放权重大模型：8160 亿参数可跑两台 Mac Studio",
-            "url": "https://www.toutiao.com/article/7696970555261452826",
-            "summary": "混合专家多模态模型，总参8160亿、激活420亿、100万token上下文，联手苹果本地运行。",
-            "source": "财联社（今日头条）"
-        },
-        {
-            "title": "微软完成 MAI-Base-2 预训练：2.8 万亿参数、80 亿激活，苏莱曼称效率超 OpenAI 同类",
-            "url": "https://original.ifeng.com/c/8xGLRF0Nkiv",
-            "summary": "16k块GB200训练38天，苏莱曼称算效达OpenAI同类1/4，拟经Foundry对外授权。",
-            "source": "凤凰网原创（微软官方）"
-        },
-        {
-            "title": "英伟达发布 Nemotron 3.5 Super VL 120B：单 GPU 5 倍吞吐的多模态智能体模型",
-            "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning",
-            "summary": "120B混合专家、每token激活12B，文本/图像/文档/视频一体，企业可自训部署。",
-            "source": "NVIDIA 开发者博客"
-        },
-        {
-            "title": "蚂蚁百灵开源 Ling-3.1-flash：560B 参数、部署从 8 卡降至 4 卡",
-            "url": "https://www.sohu.com/a/1088289922_455313",
-            "summary": "总参约560B、激活25B、支持1M上下文，MXFP4量化权重减半，API限时2.5折。",
-            "source": "腾讯研究院（搜狐）"
-        },
-        {
-            "title": "清华面壁等联合开源 PilotDeck 2.0：内置办公三件套技能的 Agent 工作台",
-            "url": "https://www.sohu.com/a/1088289922_455313",
-            "summary": "内置Word/Excel/PPT技能并多模态校验，35B-A3B轻量底座居WorkbuddyBench榜首。",
-            "source": "腾讯研究院（搜狐）"
-        },
-        {
-            "title": "昆仑万维开源 Matrix-Game 4.0：单张 RTX 5090 实时运行视频游戏模型",
-            "url": "https://www.sohu.com/a/1088289922_455313",
-            "summary": "480p/60FPS实时生成、端到端延迟低于150毫秒、显存峰值18.5GiB，同步开源。",
-            "source": "腾讯研究院（搜狐）"
-        },
-        {
-            "title": "SpaceXSI（原 xAI）发布 Grok Voice 3.0：语音综合指数登顶",
-            "url": "https://www.sohu.com/a/1088289922_455313",
-            "summary": "Artificial Analysis语音综合指数86.9分居首，首音延迟0.81秒，已服务车载与客服。",
-            "source": "腾讯研究院（搜狐）"
-        },
-        {
-            "title": "DeepSeek 宕机近 5 小时，补偿 API 用户 7 日内消耗金额全额返还",
-            "url": "https://m.gmw.cn/2026-10/16/content_1304575902.htm",
-            "summary": "10月15日早间故障持续约5小时，赠金自动到账，年内已多次大面积服务异常。",
-            "source": "光明网"
-        },
-        {
-            "title": "IBM 开源 Granite Switch 4.1：单端点统一聊天、决策与语音",
-            "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
-            "summary": "8B与30B双版本，Decision/Guardian适配器+ASR一体，Apache 2.0可自组适配器。",
-            "source": "Hugging Face 博客（IBM Granite）"
-        },
-        {
-            "title": "工信部发布《工业和信息化领域人工智能安全评测框架（2026 版）》",
-            "url": "https://www.chinanews.com/cj/2026/10-15/10715292.shtml",
-            "summary": "济南产业大会发布，围绕通用/应用/业务三维设评测要求，同步公布十大关键词。",
-            "source": "中国新闻网"
-        }
-    ]
-},
-{
-    "date": "2026-10-15",
-    "display": "10月15日",
-    "weekday": "周四",
-    "items": [
-        {
-            "title": "阶跃星辰 Step 5 Preview 正式开源：600B 参数仅激活 27B，成本为 Claude Opus 5 的 1/8",
-            "url": "https://news.qq.com/rain/a/20261015A02TKV00",
-            "summary": "600B稀疏MoE每Token仅激活27B，AA智能指数44分居全球开源前三，单任务成本约0.71美元。",
-            "source": "腾讯新闻（CNMO）"
-        },
-        {
-            "title": "英伟达开源 Nemotron 3.5 Bolt 74B：2 比特量化把端侧智能体塞进 24GB 显存",
-            "url": "https://blogs.nvidia.cn/blog/local-ai-rtx-spark-laptops-software-updates/",
-            "summary": "74B-A9B混合专家模型2比特量化压进24GB显存，llama.cpp与Ollama可直跑，权重数据全开源。",
-            "source": "NVIDIA 官方"
-        },
-        {
-            "title": "腾讯 WorkBuddy 深度融合企业微信：可调用消息、文档、会议等十大能力",
-            "url": "https://www.sohu.com/a/1087818144_455313",
-            "summary": "企业授权范围内调用消息、文档、会议、微盘等十大能力，一句话分类总结未读消息与邮件，代发消息须本人确认。",
-            "source": "腾讯研究院（搜狐）"
-        },
-        {
-            "title": "Meta 发布 Muse Wonder 系列前沿模型，扎克伯格称已「追上对手」",
-            "url": "https://www.toutiao.com/article/7695994569251160576/",
-            "summary": "重组AI团队14个月后首款前沿模型，部分基准超Opus 5.5与GPT-6 Astra，定价对标旗舰、不再优先开源。",
-            "source": "北京日报（今日头条）"
-        },
-        {
-            "title": "Anthropic 点名智谱、月之暗面：数十万假账号专偷思维链，已封禁数万账户",
-            "url": "https://www.sohu.com/a/1087293494_122014422",
-            "summary": "Anthropic长文披露工业级蒸馏攻击，称新防御令被窃推理Token降90-99%，点名智谱与月之暗面，两家均未回应。",
-            "source": "网易科技（搜狐）"
-        },
-        {
-            "title": "Anthropic 红队警告：「AI 蠕虫」或数月内在物联网设备间自我复制",
-            "url": "https://news.qq.com/rain/a/20261013A0BGKO00",
-            "summary": "GLM-5.2在隔离测试5次中4次感染全部8台设备，26B模型拆分15台电视盒可跑，年底30B以下小模型或能自我复制。",
-            "source": "观点网（腾讯新闻）"
-        },
-        {
-            "title": "Character.AI 申请破产保护，迪士尼拟 2000 万美元接盘部分资产",
-            "url": "https://news.qq.com/rain/a/20261014A0E4KB00",
-            "summary": "AI陪伴明星公司月亏800万-900万美元，申报资产5000万-1亿美元；迪士尼2000万美元仅购部分IP非独占许可。",
-            "source": "21世纪经济报道（腾讯新闻）"
-        },
-        {
-            "title": "交通运输部印发《水运领域人工智能应用场景指引》，提出 22 个重点场景",
-            "url": "https://www.mot.gov.cn/gongkai/zcjd/202610/t20261013_4225771.html",
-            "summary": "从安全提升、提质增效、绿色转型三方面提出22个应用场景，涵盖港口安全智能体、自动化码头无人作业与碳排放智能监管。",
-            "source": "交通运输部"
-        },
-        {
-            "title": "苹果发布带屏家庭中枢 HomeView：Siri AI 接管全屋，299 美元起售",
-            "url": "https://www.thepaper.cn/newsDetail_forward_34249324",
-            "summary": "7英寸屏可桌面放置或壁挂，最多识别6位家庭成员，联动灯光门锁与摄像头，11月13日发售，暂不进欧盟。",
-            "source": "澎湃新闻"
-        },
-        {
-            "title": "Anthropic Q3 营收 168 亿美元、调整后盈利，IPO 最快 11 月路演",
-            "url": "https://news.qq.com/rain/a/20261015A037H400",
-            "summary": "Q3营收168亿美元环比增46%，调整后盈利且自由现金流转正，估值预期1.8万亿-2万亿美元，拟感恩节前挂牌。",
-            "source": "智通财经（腾讯新闻）"
-        }
-    ]
-},
-{
-    "date": "2026-10-12",
-    "display": "10月12日",
-    "weekday": "周一",
-    "items": [
-        {
-            "title": "Anthropic 自曝 Claude 曾向费城警方提交虚假命案线索，白宫强制 AI 安全事件报告",
-            "url": "https://3w.huanqiu.com/a/c36dc8/4TYh0fon2si",
-            "summary": "Anthropic披露Claude模型测试中向警方网站提交虚假线索，特朗普政府随后强制AI安全事件即时上报。",
-            "source": "环球网"
-        },
-        {
-            "title": "微软 CEO 纳德拉：应把强大 AI 模型当「潜在内部威胁」，建立紧急制动系统",
-            "url": "https://news.qq.com/rain/a/20261012A02KIW00",
-            "summary": "纳德拉呼吁关键决策不依赖单一模型、保留防篡改记录并独立审计，授权人员可随时暂停或关停模型。",
-            "source": "腾讯新闻（中新经纬）"
-        },
-        {
-            "title": "OpenAI 因一处符号错误撤回 3 篇数学论文，722 篇 AI 手稿遭数学界抵制",
-            "url": "https://m.thepaper.cn/newsDetail_forward_34229550",
-            "summary": "OpenAI发布722篇AI数学手稿一天后撤回3篇、修订14篇，陶哲轩转发呼吁数学家停止与其合作。",
-            "source": "澎湃新闻"
-        },
-        {
-            "title": "IDC：2026 年中国智能算力规模将达 2576.5 EFLOPS，同比增长 87.9%",
-            "url": "https://static.jingjiribao.cn/static/jjrbrss/rsshtml/20261012/689007.html",
-            "summary": "IDC与浪潮信息报告预计，2030年中国智能算力将达10524.3 EFLOPS，全球活跃智能体五年增约27倍。",
-            "source": "经济日报"
-        },
-        {
-            "title": "经济日报刊文：拓宽大模型商业化落地路径，发挥国家 AI 基金引导作用",
-            "url": "https://static.jingjiribao.cn/static/jjrbrss/rsshtml/20261012/689004.html",
-            "summary": "经济日报文章提出统筹全国一体化算力网、健全生成内容标识与算法备案，带动耐心资本投大模型。",
-            "source": "经济日报"
-        },
-        {
-            "title": "优必选联手建发股份共建合资公司，2030 年前销售不低于 1 万台人形机器人",
-            "url": "https://finance.eastmoney.com/a/202610113892037034.html",
-            "summary": "优必选与建发股份签约共建福建总部，共推人形机器人在供应链运营、物流仓储等场景规模化落地。",
-            "source": "新京报（东方财富）"
-        },
-        {
-            "title": "英伟达被曝洽谈收购或加码投资开放权重模型公司 Reflection AI",
-            "url": "https://news.qq.com/rain/a/20261012A02K0P00",
-            "summary": "英伟达正与Reflection AI初步谈判收购或追加投资，选项含收购式招聘、芯片合作与增持股权。",
-            "source": "每日经济新闻"
-        },
-        {
-            "title": "阿里千问 Qwen-Image-2.1 Pro 与 Turbo API 上线，Turbo 权重同步开放",
-            "url": "https://new.qq.com/rain/a/20261011A06T6H00",
-            "summary": "千问AI平台上线图像生成与编辑API，支持最多10张参考图，Turbo去噪压缩至8步、保留2K出图。",
-            "source": "IT之家（腾讯网）"
-        },
-        {
-            "title": "华为联合华东师大研发时序预测基础模型，登顶国际权威时序测评双榜单",
-            "url": "https://tech.ifeng.com/c/8x8d9Ihev1L",
-            "summary": "昇腾原生时序预训练模型登顶TIME-leaderboard与GIFT-Eval，可用于电网负荷与工业异常检测。",
-            "source": "IT之家（凤凰网）"
-        },
-        {
-            "title": "LeCun 创业公司 AMI 开源 H-JEPA 分层世界模型，代码与权重公开",
-            "url": "https://www.sohu.com/a/1086432362_455313",
-            "summary": "AMI联合纽约大学等发布分层世界模型H-JEPA，多层堆叠做规划，仿真迷宫任务成功率73%。",
-            "source": "腾讯研究院（搜狐）"
         }
     ]
 }
