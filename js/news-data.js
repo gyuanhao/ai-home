@@ -2,6 +2,73 @@
  * AI家AI户 · 每日AI资讯数据
  * 结构：每个元素为 { date, display, weekday, items:[ {title,url,summary,source} ] }，整体赋值给 window.AIHomeNews = [
 {
+    "date": "2026-12-30",
+    "display": "12月30日",
+    "weekday": "周三",
+    "items": [
+        {
+            "title": "谷歌披露两款Gemini 4模型代码遭窃，未发现用户数据被访问",
+            "url": "https://www.cls.cn/detail/2576323",
+            "summary": "圣诞节期间独立云端测试环境遭入侵，攻击者借员工凭证漏洞窃取代码，正配合执法调查。",
+            "source": "财联社"
+        },
+        {
+            "title": "腾讯个人AI助手「小元」全渠道上线，一句话点外卖订餐厅",
+            "url": "https://news.qq.com/rain/a/20261229A0G79R00",
+            "summary": "与元宝共用账号、主打替用户办事，安卓渠道12月29日跟进，目前仍需邀请码进入。",
+            "source": "腾讯新闻"
+        },
+        {
+            "title": "字节跳动推出SeedWorld世界模型，可精准控制4D场景",
+            "url": "https://news.qq.com/rain/a/20261230A059E100",
+            "summary": "提出可编程世界模型范式，支持视角、运动与事件独立控制，1.0 Preview先向受邀企业开放。",
+            "source": "腾讯新闻（字节跳动Seed）"
+        },
+        {
+            "title": "蚂蚁开源全双工语音模型LLaDA3.0-Live，插话0.6秒停下",
+            "url": "https://www.163.com/dy/article/LFBJFPL2051180F7.html",
+            "summary": "中英双语边听边说，两项全双工评测居开源第一，附和「嗯」不会误打断对话。",
+            "source": "智东西（网易）"
+        },
+        {
+            "title": "智元发布超拟人机器人NORA：174厘米机身集成103个自由度",
+            "url": "https://www.cnstock.com/commonDetail/849016",
+            "summary": "号称全球首个「具身偶像」，可演绎30余种舞蹈与弹琴，概念版商用预计2027年推出。",
+            "source": "上海证券报·中国证券网"
+        },
+        {
+            "title": "蚂蚁灵波完成60亿元A轮融资，加码具身原生基础模型",
+            "url": "https://www.cnr.cn/tech/techph/20261229/t20261229_527919362.shtml",
+            "summary": "20余家产业与财务机构参投，资金用于基础模型研发与商业化落地，蚂蚁持续加注。",
+            "source": "央广网"
+        },
+        {
+            "title": "Sand.ai开源4800亿参数视频模型MAGI-2，权重与推理代码公开",
+            "url": "https://www.cnstock.com/commonDetail/849023",
+            "summary": "原生音画生成MoE架构，每次仅激活约280亿参数，多家国产算力平台即将完成适配。",
+            "source": "上海证券报·中国证券网"
+        },
+        {
+            "title": "我国首个企业智能化成熟度评估国家标准AIMM在京发布",
+            "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=3649646456674595131&channelId=1119",
+            "summary": "GB/T 48963—2026构建评估框架与分级指引，为企业智能化转型提供统一参照。",
+            "source": "央视网"
+        },
+        {
+            "title": "美国五大AI巨头CEO将于明年2月出席国会听证会",
+            "url": "https://www.cls.cn/detail/2576300",
+            "summary": "奥尔特曼、马斯克等五人将于2027年2月9日作证，聚焦AI安全、责任与电力成本。",
+            "source": "财联社"
+        },
+        {
+            "title": "英伟达研发2万亿参数旗舰Nemotron，预计2027年推出",
+            "url": "https://news.qq.com/rain/a/20261229A07C9600",
+            "summary": "采用稀疏MoE架构、每次激活约1000亿参数，主打开放权重与更高推理吞吐。",
+            "source": "腾讯新闻（科创板日报）"
+        }
+    ]
+},
+{
     "date": "2026-12-28",
     "display": "12月28日",
     "weekday": "周一",
@@ -1192,73 +1259,6 @@
             "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODgxMzE4OA==&mid=2247484263&idx=1&sn=d39c29d900b1a0597d5179fe4180714b&chksm=c124c671a301525e1c1b6961bca6210e0f312841cac8bc30f85d7fd89a53a68a6bf21b7b4385#rd",
             "summary": "Lean 与 Mathlib 确认 Anthropic 数学家借 Claude 完成的证明通过验证，约 1700 万行。",
             "source": "AI早报·微信"
-        }
-    ]
-},
-{
-    "date": "2026-11-13",
-    "display": "11月13日",
-    "weekday": "周五",
-    "items": [
-        {
-            "title": "工信部：预置智能体须「持证上岗」，手机平板穿戴纳入进网管理",
-            "url": "https://app.xinhuanet.com/news/article.html?articleId=202611124a006d6abe00498c85653ccfa2db2dc3",
-            "summary": "工信部印发通知，预装智能体的手机平板穿戴须进网检测、配唯一身份码、OTA 升级报备。",
-            "source": "新华网"
-        },
-        {
-            "title": "中国开源模型全球产业端加速落地，Revolut 用智谱 GLM 替换 OpenAI",
-            "url": "https://news.cctv.com/2026/11/13/ARTI8jijUA0t4yQ9Pa5jznM8261113.shtml",
-            "summary": "新华网里斯本峰会综述：中国开源模型凭低成本、可私有部署进入海外企业生产系统。",
-            "source": "央视网"
-        },
-        {
-            "title": "豆包工作接入 Kimi 3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 等第三方模型",
-            "url": "https://www.cnr.cn/mspd/jrhm/20261112/t20261112_527870283.shtml",
-            "summary": "豆包工作新增多款第三方模型并推限时额度优惠，模型能力走向商品化。",
-            "source": "央广网"
-        },
-        {
-            "title": "自变量 GreatWall 通用具身大模型完成备案，成大湾区首家",
-            "url": "https://www.eeo.com.cn/2026/1112/1090843.shtml",
-            "summary": "自变量机器人 GreatWall 通过广东备案，从可部署进入可规模化商用的合规状态。",
-            "source": "经济观察网"
-        },
-        {
-            "title": "张一鸣：字节 AI 最早 2029 或 2030 年追平 OpenAI 与 Anthropic",
-            "url": "https://new.qq.com/rain/a/20261112A0AVR700",
-            "summary": "张一鸣称字节 Seed 预训练数据规模仍偏小，追平前沿最早也要到 2029 或 2030 年。",
-            "source": "腾讯新闻"
-        },
-        {
-            "title": "美国五家非营利组织起诉 AI 巨头，要求冻结新模型开发",
-            "url": "https://www.163.com/dy/article/LBJL4CJU0519C6T9.html",
-            "summary": "美联社：联盟诉 OpenAI、谷歌、Meta、Anthropic 及 SpaceX AI，指控其无法防止灾难性伤害。",
-            "source": "中新经纬"
-        },
-        {
-            "title": "李彦宏百度世界2026：AI 下一幕是智能组织，岗位不会消失但会收敛",
-            "url": "https://kuaibao.qq.com/s/20261113A031J500?refer=cp_1009",
-            "summary": "李彦宏提组织进化三原则，未来岗位大致分为 Builder 与 Seller 两类。",
-            "source": "每日经济新闻"
-        },
-        {
-            "title": "百度发布文心闪电深度思考、文心一镜微表情两款应用模型",
-            "url": "https://www.163.com/dy/article/LBJOI5HF0534A4SC.html",
-            "summary": "百度世界2026 发布文心闪电深度思考与一镜微表情两款应用模型，千帆平台开放 API。",
-            "source": "界面新闻"
-        },
-        {
-            "title": "通芯智能完成数亿元融资，朱松纯发起，首款 AGI 芯片 12 月验证",
-            "url": "https://www.163.com/dy/article/LBJOI5HF0534A4SC.html",
-            "summary": "通芯智能获数亿元融资，首款支持 AGI 算法的推理芯片计划 12 月初开展 FPGA 原型验证。",
-            "source": "界面新闻"
-        },
-        {
-            "title": "美联航禁止个人 AI 助手接入系统预订机票",
-            "url": "https://www.163.com/dy/article/LBJOI5HF0534A4SC.html",
-            "summary": "美联航 11 月 11 日宣布禁止第三方 AI 助手订票，担心泄露客户敏感信息或非本意购买。",
-            "source": "界面新闻"
         }
     ]
 }
