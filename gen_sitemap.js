@@ -4,7 +4,7 @@ const path = require('path');
 
 const ROOT = __dirname;
 const BASE = 'https://myaishome.com/';
-const TODAY = '2026-09-28';
+const TODAY = '2026-12-31';
 
 const EXCLUDE = new Set([
   '404.html',
@@ -57,7 +57,7 @@ function metaFor(rel) {
   if (rel === 'index.html') return { p: 1.0, c: 'weekly', m: TODAY };
   if (['models.html', 'compare.html', 'skills.html', 'vs/index.html'].includes(rel))
     return { p: 0.9, c: 'weekly', m: TODAY };
-  if (['compare-custom.html', 'picker.html', 'news.html', 'about.html'].includes(rel))
+  if (['compare-custom.html', 'picker.html', 'news.html', 'about.html', 'macro-calendar.html'].includes(rel))
     return { p: 0.8, c: 'monthly', m: TODAY };
   if (rel.startsWith('models/')) return { p: 0.8, c: 'weekly', m: TODAY };
   if (rel.startsWith('blog/')) return { p: 0.7, c: 'monthly', m: TODAY };

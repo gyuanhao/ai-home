@@ -114,6 +114,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           <InkLink href="privacy.html">隐私政策</InkLink>
           <InkLink href="blog/">{t(lang, "navBlog")}</InkLink>
           <InkLink href="papers.html">{t(lang, "navPapers")}</InkLink>
+          <InkLink href="macro-calendar.html">{t(lang, "navCalendar")}</InkLink>
         </div>
         <div className="text-xs text-[#475569]/70">{t(lang, "footerNote")} · 站点最后更新 2026年8月</div>
       </div>

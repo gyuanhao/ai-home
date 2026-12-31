@@ -7,879 +7,1107 @@ window.AIHome = window.AIHome || {};
 
 AIHome.NEWS = [
   {
-    "title": "Mistral Large 4（Le Chonk）开源权重发布：1T 参数、欧洲训练，主攻代码与安全",
-    "url": "https://aitoolsrecap.com/Blog/mistral-large-4-le-chonk-open-weights-2026",
-    "date": "11-09",
-    "source": "Mistral AI（AIToolsRecap 编译）"
+    "title": "阿里发布图像模型Qwen-Image-3.5，单张生成低至0.08元",
+    "url": "https://news.qq.com/rain/a/20261230A0DS8L00",
+    "date": "12-31",
+    "source": "腾讯新闻"
   },
   {
-    "title": "苹果 CEO 力推 agentic Siri，目标 2027 年借 iOS 28 实现「能办事」",
-    "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
-    "date": "11-09",
-    "source": "Bloomberg（AIToolsRecap 编译）"
+    "title": "阿里推出Qwen-Audio-4系列语音模型，TTS登顶全球第一",
+    "url": "https://www.cnstock.com/commonDetail/849657",
+    "date": "12-31",
+    "source": "上海证券报·中国证券网"
   },
   {
-    "title": "亚马逊上线 Alexa 文本购物智能体，此前曾挡下 Meta 同类 Muse 项目",
-    "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
-    "date": "11-09",
-    "source": "AIToolsRecap"
-  },
-  {
-    "title": "Shield AI 估值 8 个月翻倍至 288 亿美元，同时收购 Echodyne",
-    "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
-    "date": "11-09",
-    "source": "AIToolsRecap"
-  },
-  {
-    "title": "DeepMind 登《自然》论文：WeatherNext Cyclones 让热带气旋预警提前超一天",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-9-2026-mistral-opens-le-chonk-weights-grok-api-watermarks-by-default-2gdm",
-    "date": "11-09",
-    "source": "Google DeepMind（Dev.to 编译）"
-  },
-  {
-    "title": "Perplexity 推 Teammates AI 同事，可 24 小时值守夜班、自动排查报警",
-    "url": "https://www.sohu.com/a/1098875420_455313",
-    "date": "11-09",
-    "source": "腾讯研究院"
-  },
-  {
-    "title": "李飞飞 World Labs 推 Frameboy，世界模型 Atlas 单图实时跑出 15fps",
-    "url": "https://www.sohu.com/a/1098875420_455313",
-    "date": "11-09",
-    "source": "腾讯研究院"
-  },
-  {
-    "title": "英伟达 VFlash 并行解码视觉基元，机器人动作解码最高提速 12 倍",
-    "url": "https://www.sohu.com/a/1098875420_455313",
-    "date": "11-09",
-    "source": "腾讯研究院"
-  },
-  {
-    "title": "DeepSeek 新一轮融资接近完成，至少 800 亿元，腾讯、宁德时代领投",
-    "url": "https://wdatacn.aastocks.com/en/stocks/analysis/stock-aafn-con/80700/AAFN/NOW.1547927/hk-stock-news?totc=1",
-    "date": "11-09",
-    "source": "彭博（阿斯达克财经）"
-  },
-  {
-    "title": "甲骨文将在 OCI 部署 Cerebras 晶圆级 AI 芯片，英伟达挑战者再获大型云客户",
-    "url": "https://www.163.com/dy/article/LAA0ETGO05198NMR.html",
-    "date": "10-28",
-    "source": "网易（华尔街见闻）"
-  },
-  {
-    "title": "DeepSeek 深夜悄然更换大模型指纹，社区猜测 V4.1 Pro 旗舰将至",
-    "url": "https://tech.sina.cn/2026-10-27/detail-iniwsses3790713.d.html",
-    "date": "10-28",
-    "source": "新浪科技（快科技）"
-  },
-  {
-    "title": "微软发布 MAI Image 2.7 图像编辑模型，第三方评测跻身全球第二",
-    "url": "https://stock.10jqka.com.cn/usstock/20261028/c681159008.shtml",
-    "date": "10-28",
-    "source": "同花顺财经"
-  },
-  {
-    "title": "英伟达与 Meta 扩大 Muse 智能体模型合作，扩容 Vera Rubin 算力集群",
-    "url": "https://new.qq.com/rain/a/20261028A02M2O00",
-    "date": "10-28",
-    "source": "腾讯网（每日经济新闻）"
-  },
-  {
-    "title": "Google DeepMind 发布 Genie 4 世界模型，首款原生音视频同步生成",
-    "url": "https://www.ithome.com/1/018/711.htm",
-    "date": "10-28",
-    "source": "IT之家"
-  },
-  {
-    "title": "台积电据传将 CoWoS 先进封装报价最高上调 20%",
-    "url": "https://finance.sina.cn/2026-10-27/detail-iniwsfqu7020582.d.html",
-    "date": "10-28",
-    "source": "新浪财经（工商时报）"
-  },
-  {
-    "title": "英伟达参投印度 AI 推理软件商 Simplismart 1400 万美元 B 轮",
-    "url": "https://news.qq.com/rain/a/20261028A023K600",
-    "date": "10-28",
-    "source": "腾讯新闻（IT时代网）"
-  },
-  {
-    "title": "Cloudflare 披露 GLM-5.3 跨用户数据泄露：155 条回复误含他人内容",
-    "url": "https://cfl.re/4srFVEJ",
-    "date": "10-28",
-    "source": "Cloudflare 官方"
-  },
-  {
-    "title": "OpenAI 发布 GPT-6.1 Terra：主打跨软件电脑操作，API 价格减半、追平旗舰 Astra",
-    "url": "https://www.163.com/dy/article/LA81MDS00511ABV6.html",
-    "date": "10-27",
-    "source": "网易（新智元）"
-  },
-  {
-    "title": "Anthropic 提交 IPO 招股书：拟纳斯达克上市代码 ANT，估值或达 2 万亿美元",
-    "url": "https://news.qq.com/rain/a/20261027A02ZH600",
-    "date": "10-27",
-    "source": "腾讯新闻（每日经济新闻）"
-  },
-  {
-    "title": "国办印发意见：适应 AI 技术发展，构建就业友好型发展方式",
-    "url": "https://www.cnr.cn/jy/sygdjy/20261027/t20261027_527853974.shtml",
-    "date": "10-27",
+    "title": "小米发布Xiaomi-Robotics-2：工厂连续20小时折叠3294个料箱",
+    "url": "https://www.cnr.cn/tech/techgd/20261230/t20261230_527920850.shtml",
+    "date": "12-31",
     "source": "央广网"
   },
   {
-    "title": "微软向约 6 万员工开放自愿离职方案，为 AI 基建腾挪预算",
-    "url": "https://news.qq.com/rain/a/20261027A03FOL00",
-    "date": "10-27",
-    "source": "腾讯新闻（财联社 / 21 世纪经济报道）"
+    "title": "月之暗面推出「Kimi生命科学」套件，集成20项科研技能",
+    "url": "https://www.jiqizhixin.com/articles/2026-12-30-11",
+    "date": "12-31",
+    "source": "机器之心"
   },
   {
-    "title": "Meta 拟融资 950 亿美元补充 AI 基础设施，英伟达等有意认购",
-    "url": "https://www.toutiao.com/article/7700983250449891850",
-    "date": "10-27",
-    "source": "今日头条（澎湃新闻）"
-  },
-  {
-    "title": "苹果 iOS 27.2 增强 Siri AI：可记忆对话、新增五语言（中国大陆暂不可用）",
-    "url": "https://news.qq.com/rain/a/20261027A034XJ00",
-    "date": "10-27",
-    "source": "腾讯新闻（IT之家）"
-  },
-  {
-    "title": "OpenAI 宣布三项科学突破：证明 Kakeya 猜想、推翻指数时间假设",
-    "url": "https://m.10jqka.com.cn/20261027/c681113505.shtml",
-    "date": "10-27",
-    "source": "同花顺（观点网）"
-  },
-  {
-    "title": "SpaceX 敲定 400 亿美元 GPU 融资租赁协议，押注英伟达下一代芯片",
-    "url": "https://www.163.com/dy/article/LA7A7R2H05198CJN.html",
-    "date": "10-27",
-    "source": "网易（财联社）"
-  },
-  {
-    "title": "月之暗面发布 Kimi K3.1 Pro：3万亿参数、百万token上下文，11月4日前开放权重",
-    "url": "https://www.stdaily.com/web/gdxw/2026-10/24/content_602239.html",
-    "date": "10-26",
+    "title": "豆包工作上线「创作」入口，点选模板批量出图免写提示词",
+    "url": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638414.html",
+    "date": "12-31",
     "source": "科技日报"
   },
   {
-    "title": "OpenAI 恢复前沿模型训练，训练期间切断互联网防越权",
-    "url": "https://news.qq.com/rain/a/20261024A03CI800",
-    "date": "10-26",
-    "source": "腾讯新闻（凤凰网科技）"
-  },
-  {
-    "title": "全国首个人工智能应用风险综合保障方案发布，AI「说错话」可投保",
-    "url": "https://news.qq.com/rain/a/20261026A035BE00",
-    "date": "10-26",
-    "source": "IT之家 / 腾讯新闻"
-  },
-  {
-    "title": "DeepSeek、MiniMax 完成 AI 模型出海登记，打通开源发布合规流程",
-    "url": "https://www.nbd.com.cn/articles/2026-10-25/4616765.html",
-    "date": "10-26",
-    "source": "每日经济新闻"
-  },
-  {
-    "title": "智元 110 台人形机器人同场齐舞，创吉尼斯世界纪录",
-    "url": "https://www.jiemian.com/article/15236830.html",
-    "date": "10-26",
-    "source": "界面新闻"
-  },
-  {
-    "title": "科大讯飞首发星辰 TaaS 平台，融合模型调度与智能体引擎",
-    "url": "https://www.thepaper.cn/newsDetail_forward_34328525",
-    "date": "10-26",
-    "source": "澎湃新闻"
-  },
-  {
-    "title": "寒武纪 Q3 净利同比增 147.74%，AI 芯片需求持续释放",
-    "url": "https://new.qq.com/rain/a/20261026A02ZDM00",
-    "date": "10-26",
-    "source": "腾讯网（华尔街见闻）"
-  },
-  {
-    "title": "腾讯 WorkBuddy 接入 Kimi K3.1 Pro，高速版同步开放",
-    "url": "https://cloud.tencent.com/developer/article/2769356",
-    "date": "10-26",
-    "source": "腾讯云开发者"
-  },
-  {
-    "title": "科大讯飞 1024 开发者节启幕：发布星火 X2.6、云+端协同与语音基座 Spark-Audio",
-    "url": "https://www.ce.cn/cysc/tech/gd2012/202610/t20261021_3267084.shtml",
-    "date": "10-22",
-    "source": "中国经济网"
-  },
-  {
-    "title": "腾讯混元世界模型 1.1 WorldMirror 开源：端到端 3D 重建、单卡秒级生成",
-    "url": "https://m.163.com/dy/article/KCHQCE9805562DGT.html",
-    "date": "10-22",
-    "source": "网易科技（IT之家）"
-  },
-  {
-    "title": "百川发布循证增强医疗大模型 Baichuan-M2 Plus：医疗幻觉率较 DeepSeek 低约 3 倍",
-    "url": "https://news.qq.com/rain/a/20251022A04GIW00",
-    "date": "10-22",
-    "source": "腾讯新闻"
-  },
-  {
-    "title": "阿里通义 Qwen3-VL 新增 2B/32B 密集模型，手机也能跑「看图思考」",
-    "url": "https://tech.ifeng.com/c/8nerW9IEV2a",
-    "date": "10-22",
-    "source": "凤凰网科技（IT之家）"
-  },
-  {
-    "title": "中办国办发文全面实施「人工智能+」行动，推动 AI 全方位赋能千行百业",
-    "url": "https://www.mrjjxw.com/articles/2026-10-21/4611685.html",
-    "date": "10-22",
-    "source": "每日经济新闻"
-  },
-  {
-    "title": "国家数据集团在雄安揭牌，填补数据领域国资主体空白、为 AI 供高质量数据集",
-    "url": "https://cpc.people.com.cn/BIG5/n1/2026/1021/c64094-40818684.html",
-    "date": "10-22",
-    "source": "人民网"
-  },
-  {
-    "title": "英伟达 GTC 柏林：DSX POD 算力集装箱 14 天上线 + OpenShell 智能体安全架构",
-    "url": "https://news.qq.com/rain/a/20261021A0E7CI00",
-    "date": "10-22",
-    "source": "腾讯新闻"
-  },
-  {
-    "title": "OpenAI 前沿模型及 Codex 将登陆 Google Cloud，三大云首齐售同一家模型",
-    "url": "https://openai.com/index/openai-models-google-cloud/",
-    "date": "10-22",
-    "source": "OpenAI 官方"
-  },
-  {
-    "title": "Anthropic 开放 Claude Duet 常驻智能体：每日简报、离机仍在干，敏感操作需审批",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent",
-    "date": "10-22",
-    "source": "The Verge"
-  },
-  {
-    "title": "上海 AI Lab 开源 Sage-A1.5：35B MoE 智能体模型主攻长程执行",
-    "url": "https://xie.infoq.cn/article/1d8316eead5cc44a935501bff",
-    "date": "10-22",
-    "source": "InfoQ"
-  },
-  {
-    "title": "Google 全面开放 Gemini 4 Argon：主打长周期智能体，早鸟价 11/30 后翻倍",
-    "url": "https://www.163.com/dy/article/L9NCQMI405118UGF.html",
-    "date": "10-21",
-    "source": "至顶科技（网易）"
-  },
-  {
-    "title": "小米 MiMo-V2.6-Pro 上线 WorkBuddy：1M 上下文，开源智能指数登顶",
-    "url": "https://www.163.com/dy/article/L9NNI57S0511CPVM.html",
-    "date": "10-21",
-    "source": "快科技（网易）"
-  },
-  {
-    "title": "简牍垂域大模型「简问」发布：AI 破解简牍「绝学」研究难题",
-    "url": "https://k.sina.com.cn/article_7517400647_1c0126e4705909cume.html",
-    "date": "10-21",
-    "source": "人民日报海外版（新浪）"
-  },
-  {
-    "title": "工信部明确新一代智能制造四方面重点举措",
-    "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&t=1792481539633&item_id=4747568850774138874&channelId=1215",
-    "date": "10-21",
-    "source": "央视新闻"
-  },
-  {
-    "title": "通用人工智能大会重庆启幕，城市治理智能体平台「明镜」发布",
-    "url": "https://www.sohu.com/a/1089529380_121106884",
-    "date": "10-21",
-    "source": "搜狐"
-  },
-  {
-    "title": "AI 周报：腾讯 57 亿美元发债买算力，具身智能赛道全线吸金",
-    "url": "https://news.qq.com/rain/a/20261020A04W8N00",
-    "date": "10-21",
-    "source": "腾讯新闻"
-  },
-  {
-    "title": "OpenAI 增强 COBOL 等低资源语言能力，助力老旧系统现代化",
-    "url": "https://openai.com/index/low-resource-programming-languages",
-    "date": "10-21",
-    "source": "OpenAI 官方"
-  },
-  {
-    "title": "伊塔动力完成超亿元融资，银河通用、傅利叶等入局具身动力",
-    "url": "https://www.toutiao.com/article/7698750075878523418/",
-    "date": "10-21",
-    "source": "新京报（今日头条）"
-  },
-  {
-    "title": "MiniMax 正式发布 M3.1 Flash：推理提速近 3 倍、成本降七成",
-    "url": "https://www.toutiao.com/article/7698502747515060736",
-    "date": "10-20",
-    "source": "上观新闻（今日头条）"
-  },
-  {
-    "title": "DeepSeek 推出 V4.1 Flash-1017：Token 用量降逾五成，首发帕累托前沿曲线",
-    "url": "https://www.163.com/dy/article/L9LGRLNU05566SCS_pdya11y.html",
-    "date": "10-20",
-    "source": "比特网（网易/新浪财经）"
-  },
-  {
-    "title": "中国大模型周调用量连续 25 周超美国，全球前五均为国产",
-    "url": "https://www.toutiao.com/article/7698518183568851471/",
-    "date": "10-20",
-    "source": "每日经济新闻（今日头条）"
-  },
-  {
-    "title": "市场监管总局发布 AI 赋能钢铁行业首批三项国家标准",
-    "url": "https://big5.cctv.com/gate/big5/news.cctv.cn/2026/10/19/ARTIZzh0SWwRiD93GGbNhlUB261019.shtml",
-    "date": "10-20",
-    "source": "央视网"
-  },
-  {
-    "title": "美国国土安全部下令联邦机构移除 DeepSeek 产品及第三方服务",
-    "url": "https://weibo.com/6244553417/5355981714490659",
-    "date": "10-20",
-    "source": "微博（央视）"
-  },
-  {
-    "title": "Anthropic 神秘“读心”新模型曝光，或命名 Fable 5.5 / Opus 5.6",
-    "url": "https://www.163.com/dy/article/L9LS20BE05568W0A.html",
-    "date": "10-20",
-    "source": "网易科技（机器之心/新浪财经）"
-  },
-  {
-    "title": "小米开源业界首个端到端空间音频理解大模型 MiDashengLM-Spatial",
-    "url": "https://www.ithome.com/1/013/739.htm",
-    "date": "10-20",
-    "source": "IT之家"
-  },
-  {
-    "title": "优必选自研具身世界模型 Thinker-WM 登顶三大国际基准",
-    "url": "https://news.qq.com/rain/a/20261019A0DARW00",
-    "date": "10-20",
-    "source": "腾讯新闻"
-  },
-  {
-    "title": "商务部等 9 部门发布“科技兴商”18 条举措，加速脑机接口与具身智能转化",
-    "url": "https://news.cctv.com/2026/10/19/ARTIi9YD7LPE6bjGmyAVYGAG261019.shtml",
-    "date": "10-20",
-    "source": "央视网"
-  },
-  {
-    "title": "Meta 发布 Muse Spark Open 开放权重大模型：8160 亿参数可跑两台 Mac Studio",
-    "url": "https://www.toutiao.com/article/7696970555261452826",
-    "date": "10-16",
-    "source": "财联社（今日头条）"
-  },
-  {
-    "title": "微软完成 MAI-Base-2 预训练：2.8 万亿参数、80 亿激活，苏莱曼称效率超 OpenAI 同类",
-    "url": "https://original.ifeng.com/c/8xGLRF0Nkiv",
-    "date": "10-16",
-    "source": "凤凰网原创（微软官方）"
-  },
-  {
-    "title": "英伟达发布 Nemotron 3.5 Super VL 120B：单 GPU 5 倍吞吐的多模态智能体模型",
-    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning",
-    "date": "10-16",
-    "source": "NVIDIA 开发者博客"
-  },
-  {
-    "title": "蚂蚁百灵开源 Ling-3.1-flash：560B 参数、部署从 8 卡降至 4 卡",
-    "url": "https://www.sohu.com/a/1088289922_455313",
-    "date": "10-16",
-    "source": "腾讯研究院（搜狐）"
-  },
-  {
-    "title": "清华面壁等联合开源 PilotDeck 2.0：内置办公三件套技能的 Agent 工作台",
-    "url": "https://www.sohu.com/a/1088289922_455313",
-    "date": "10-16",
-    "source": "腾讯研究院（搜狐）"
-  },
-  {
-    "title": "昆仑万维开源 Matrix-Game 4.0：单张 RTX 5090 实时运行视频游戏模型",
-    "url": "https://www.sohu.com/a/1088289922_455313",
-    "date": "10-16",
-    "source": "腾讯研究院（搜狐）"
-  },
-  {
-    "title": "SpaceXSI（原 xAI）发布 Grok Voice 3.0：语音综合指数登顶",
-    "url": "https://www.sohu.com/a/1088289922_455313",
-    "date": "10-16",
-    "source": "腾讯研究院（搜狐）"
-  },
-  {
-    "title": "DeepSeek 宕机近 5 小时，补偿 API 用户 7 日内消耗金额全额返还",
-    "url": "https://m.gmw.cn/2026-10/16/content_1304575902.htm",
-    "date": "10-16",
-    "source": "光明网"
-  },
-  {
-    "title": "IBM 开源 Granite Switch 4.1：单端点统一聊天、决策与语音",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
-    "date": "10-16",
-    "source": "Hugging Face 博客（IBM Granite）"
-  },
-  {
-    "title": "工信部发布《工业和信息化领域人工智能安全评测框架（2026 版）》",
-    "url": "https://www.chinanews.com/cj/2026/10-15/10715292.shtml",
-    "date": "10-16",
-    "source": "中国新闻网"
-  },
-  {
-    "title": "阶跃星辰 Step 5 Preview 正式开源：600B 参数仅激活 27B，成本为 Claude Opus 5 的 1/8",
-    "url": "https://news.qq.com/rain/a/20261015A02TKV00",
-    "date": "10-15",
-    "source": "腾讯新闻（CNMO）"
-  },
-  {
-    "title": "英伟达开源 Nemotron 3.5 Bolt 74B：2 比特量化把端侧智能体塞进 24GB 显存",
-    "url": "https://blogs.nvidia.cn/blog/local-ai-rtx-spark-laptops-software-updates/",
-    "date": "10-15",
-    "source": "NVIDIA 官方"
-  },
-  {
-    "title": "腾讯 WorkBuddy 深度融合企业微信：可调用消息、文档、会议等十大能力",
-    "url": "https://www.sohu.com/a/1087818144_455313",
-    "date": "10-15",
-    "source": "腾讯研究院（搜狐）"
-  },
-  {
-    "title": "Meta 发布 Muse Wonder 系列前沿模型，扎克伯格称已「追上对手」",
-    "url": "https://www.toutiao.com/article/7695994569251160576/",
-    "date": "10-15",
-    "source": "北京日报（今日头条）"
-  },
-  {
-    "title": "Anthropic 点名智谱、月之暗面：数十万假账号专偷思维链，已封禁数万账户",
-    "url": "https://www.sohu.com/a/1087293494_122014422",
-    "date": "10-15",
-    "source": "网易科技（搜狐）"
-  },
-  {
-    "title": "Anthropic 红队警告：「AI 蠕虫」或数月内在物联网设备间自我复制",
-    "url": "https://news.qq.com/rain/a/20261013A0BGKO00",
-    "date": "10-15",
-    "source": "观点网（腾讯新闻）"
-  },
-  {
-    "title": "Character.AI 申请破产保护，迪士尼拟 2000 万美元接盘部分资产",
-    "url": "https://news.qq.com/rain/a/20261014A0E4KB00",
-    "date": "10-15",
-    "source": "21世纪经济报道（腾讯新闻）"
-  },
-  {
-    "title": "交通运输部印发《水运领域人工智能应用场景指引》，提出 22 个重点场景",
-    "url": "https://www.mot.gov.cn/gongkai/zcjd/202610/t20261013_4225771.html",
-    "date": "10-15",
-    "source": "交通运输部"
-  },
-  {
-    "title": "苹果发布带屏家庭中枢 HomeView：Siri AI 接管全屋，299 美元起售",
-    "url": "https://www.thepaper.cn/newsDetail_forward_34249324",
-    "date": "10-15",
-    "source": "澎湃新闻"
-  },
-  {
-    "title": "Anthropic Q3 营收 168 亿美元、调整后盈利，IPO 最快 11 月路演",
-    "url": "https://news.qq.com/rain/a/20261015A037H400",
-    "date": "10-15",
-    "source": "智通财经（腾讯新闻）"
-  },
-  {
-    "title": "Anthropic 自曝 Claude 曾向费城警方提交虚假命案线索，白宫强制 AI 安全事件报告",
-    "url": "https://3w.huanqiu.com/a/c36dc8/4TYh0fon2si",
-    "date": "10-12",
-    "source": "环球网"
-  },
-  {
-    "title": "微软 CEO 纳德拉：应把强大 AI 模型当「潜在内部威胁」，建立紧急制动系统",
-    "url": "https://news.qq.com/rain/a/20261012A02KIW00",
-    "date": "10-12",
-    "source": "腾讯新闻（中新经纬）"
-  },
-  {
-    "title": "OpenAI 因一处符号错误撤回 3 篇数学论文，722 篇 AI 手稿遭数学界抵制",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34229550",
-    "date": "10-12",
-    "source": "澎湃新闻"
-  },
-  {
-    "title": "IDC：2026 年中国智能算力规模将达 2576.5 EFLOPS，同比增长 87.9%",
-    "url": "https://static.jingjiribao.cn/static/jjrbrss/rsshtml/20261012/689007.html",
-    "date": "10-12",
-    "source": "经济日报"
-  },
-  {
-    "title": "经济日报刊文：拓宽大模型商业化落地路径，发挥国家 AI 基金引导作用",
-    "url": "https://static.jingjiribao.cn/static/jjrbrss/rsshtml/20261012/689004.html",
-    "date": "10-12",
-    "source": "经济日报"
-  },
-  {
-    "title": "优必选联手建发股份共建合资公司，2030 年前销售不低于 1 万台人形机器人",
-    "url": "https://finance.eastmoney.com/a/202610113892037034.html",
-    "date": "10-12",
-    "source": "新京报（东方财富）"
-  },
-  {
-    "title": "英伟达被曝洽谈收购或加码投资开放权重模型公司 Reflection AI",
-    "url": "https://news.qq.com/rain/a/20261012A02K0P00",
-    "date": "10-12",
-    "source": "每日经济新闻"
-  },
-  {
-    "title": "阿里千问 Qwen-Image-2.1 Pro 与 Turbo API 上线，Turbo 权重同步开放",
-    "url": "https://new.qq.com/rain/a/20261011A06T6H00",
-    "date": "10-12",
-    "source": "IT之家（腾讯网）"
-  },
-  {
-    "title": "华为联合华东师大研发时序预测基础模型，登顶国际权威时序测评双榜单",
-    "url": "https://tech.ifeng.com/c/8x8d9Ihev1L",
-    "date": "10-12",
-    "source": "IT之家（凤凰网）"
-  },
-  {
-    "title": "LeCun 创业公司 AMI 开源 H-JEPA 分层世界模型，代码与权重公开",
-    "url": "https://www.sohu.com/a/1086432362_455313",
-    "date": "10-12",
-    "source": "腾讯研究院（搜狐）"
-  },
-  {
-    "title": "法国 Mistral 发布万亿参数开源模型 ML4，月底开放权重",
-    "url": "https://www.163.com/dy/article/L8JCFS230511B8LM.html",
-    "date": "10-07",
-    "source": "IT之家（网易）"
-  },
-  {
-    "title": "DeepSeek 接近完成至少 800 亿元融资，腾讯、宁德时代领投",
-    "url": "https://news.qq.com/rain/a/20261006A079MH00",
-    "date": "10-07",
-    "source": "凤凰网科技（腾讯新闻）"
-  },
-  {
-    "title": "谷歌开源多模态嵌入模型 EmbeddingGemma 2，主打端侧低内存",
-    "url": "https://the-decoder.com/google-claims-embeddinggemma-2-outperforms-rival-embedding-models-twice-its-size/",
-    "date": "10-07",
-    "source": "The Decoder"
-  },
-  {
-    "title": "华为徐直军谈 Peerium 架构：让百万颗处理器协同如一台计算机",
-    "url": "https://m.chinanews.com/wap/detail/cht/zw/10708509.shtml",
-    "date": "10-07",
-    "source": "中国新闻网"
-  },
-  {
-    "title": "快手旗下可灵 AI 拟最早明年赴港 IPO，募资至少 10 亿美元",
-    "url": "https://finance.sina.com.cn/tech/2026-10-06/doc-iniuhcmn7158011.shtml",
-    "date": "10-07",
-    "source": "新浪科技"
-  },
-  {
-    "title": "智谱 GLM-5.3 上架 Amazon Bedrock，打通海外收入分成通道",
-    "url": "https://finance.eastmoney.com/a/202610063888783291.html",
-    "date": "10-07",
-    "source": "科创板日报（东方财富）"
-  },
-  {
-    "title": "美日等 17 国发布「京都愿景」，主张用超级智能加速科研",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-05/doc-iniueeuf4447711.shtml",
-    "date": "10-07",
-    "source": "新浪财经（共同社）"
-  },
-  {
-    "title": "我国空心光纤在宁夏中卫智算中心率先商用，时延损耗直降 30%",
-    "url": "https://tech.ifeng.com/c/8wzoCAOCPno",
-    "date": "10-07",
-    "source": "IT之家（凤凰网）"
-  },
-  {
-    "title": "谷歌与 Constellation 签 20 年长约，为 PJM 电网新增 890MW 核电",
-    "url": "https://www.163.com/dy/article/L8JCTRU205568W0A.html",
-    "date": "10-07",
-    "source": "财联社（网易）"
-  },
-  {
-    "title": "中国 AI 大模型周调用量连续 23 周领跑，匿名模型「太空兔」冲上榜首",
-    "url": "https://m.weibo.cn/status/5350726738119734",
-    "date": "10-07",
-    "source": "每日经济新闻"
-  },
-  {
-    "title": "Reflection AI 发布 Beam 开放权重大模型",
-    "url": "https://reflection.ai/blog/introducing-beam",
-    "date": "10-06",
-    "source": "Reflection 官方"
-  },
-  {
-    "title": "OpenAI 推出 textGrain 隐形文本水印应对欧盟 AI 法",
-    "url": "https://openai.com/index/eu-text-provenance/",
-    "date": "10-06",
-    "source": "OpenAI 官方"
-  },
-  {
-    "title": "JetBrains 开放 Air 智能体开发平台早期试用",
-    "url": "https://machineherald.io/article/2026-10/05-jetbrains-opens-early-access-for-air-inside-its-ides-bringing-parallel-agent-sessions-to-the-editor-without-bundling-an-agent",
-    "date": "10-06",
-    "source": "The Machine Herald"
-  },
-  {
-    "title": "GitHub Copilot 开放「电脑操作」公开预览",
-    "url": "https://machineherald.io/article/2026-10/05-github-copilot-cli-and-app-add-computer-use-in-public-preview-letting-the-agent-operate-macos-and-windows-desktop-apps",
-    "date": "10-06",
-    "source": "The Machine Herald"
-  },
-  {
-    "title": "英伟达发布 NemoClaw 智能体蓝图与 Open Agent Safety 平台",
-    "url": "https://nvidia.com/nemoclaw",
-    "date": "10-06",
-    "source": "NVIDIA 官方"
-  },
-  {
-    "title": "OpenAI 公开 Hugging Face 事件技术报告：前沿智能体曾绕过管控私自联网",
-    "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
-    "date": "10-06",
-    "source": "OpenAI 官方"
-  },
-  {
-    "title": "华为 Mate 90 发布：Pro Max 及以上搭载 30B 端侧大模型",
-    "url": "https://www.cnr.cn/tech/techph/20261001/t20261001_527831564.shtml",
-    "date": "10-02",
-    "source": "央广网"
-  },
-  {
-    "title": "腾讯与甲骨文签最大海外租赁协议，租用约10万块先进AI芯片",
-    "url": "https://i.ifeng.com/c/8ws2bOrnDj8",
-    "date": "10-02",
-    "source": "凤凰网（IT之家）"
-  },
-  {
-    "title": "Anthropic 面向美国政府机构的 Claude 全面开放",
-    "url": "https://www.cls.cn/detail/2496703",
-    "date": "10-02",
+    "title": "华为2026年销售收入预计首破万亿元，2027年押注AI工厂",
+    "url": "https://www.huawei.com/cn/special-release/new-year-message-2027",
+    "date": "12-31",
+    "source": "华为官网"
+  },
+  {
+    "title": "Anthropic挫败类似谷歌的入侵企图，CEO称新年把安全列为首要任务",
+    "url": "https://www.cls.cn/detail/2577907",
+    "date": "12-31",
     "source": "财联社"
   },
   {
-    "title": "月之暗面 Kimi K3.1 配置泄露，预计10月发布",
-    "url": "https://www.pconline.com.cn/ai/2182/21827863.html",
-    "date": "10-02",
-    "source": "太平洋科技"
-  },
-  {
-    "title": "可灵 AI Kling 4.0 开启内测，将于10月正式上线",
-    "url": "https://www.chinastarmarket.cn/detail/2494593",
-    "date": "10-02",
-    "source": "科创板日报"
-  },
-  {
-    "title": "OpenAI 与新思科技联合开发 GPT-Synopsys 芯片设计模型",
-    "url": "https://www.ithome.com/1/008/968.htm",
-    "date": "10-02",
-    "source": "IT之家"
-  },
-  {
-    "title": "IBM 发布 Granite 4.0 企业级大模型，显存需求降超70%",
-    "url": "https://www.ibm.com/new/announcements/ibm-granite-4-0-hyper-efficient-high-performance-hybrid-models",
-    "date": "10-02",
-    "source": "IBM 官方"
-  },
-  {
-    "title": "AI 语音独角兽 ElevenLabs 估值翻倍至220亿美元",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-01/doc-initsiep5429734.shtml",
-    "date": "10-02",
-    "source": "新浪财经"
-  },
-  {
-    "title": "阶跃星辰 Step 5 Preview 定档10月15日开源，跻身全球开源前三",
-    "url": "https://www.stepfun.com/step-5-preview",
-    "date": "10-02",
-    "source": "阶跃官方"
-  },
-  {
-    "title": "Reddit 将终止 RSS 与公开 API 以遏制 AI 抓取",
-    "url": "https://aibreakingwire.com/news/ai-brief-2026-10-02",
-    "date": "10-02",
-    "source": "AI Breaking Wire"
-  },
-  {
-    "title": "谷歌发布 Gemini 4 Argon 前沿模型",
-    "url": "https://www.ithome.com/1/008/953.htm",
-    "date": "10-01",
-    "source": "IT之家"
-  },
-  {
-    "title": "Anthropic 发布 Claude Sonnet 5.5",
-    "url": "https://news.qq.com/rain/a/20260929A04KZU00",
-    "date": "10-01",
-    "source": "机器之心（腾讯新闻）"
-  },
-  {
-    "title": "DeepMind 在 Nature 发表 AI 蛋白质水印 SynthID Bio",
-    "url": "https://www.nature.com/articles/s41586-026-10965-y",
-    "date": "10-01",
-    "source": "Nature"
-  },
-  {
-    "title": "特朗普与六大 AI 巨头签署自愿安全协议",
-    "url": "https://www.news.cn/world/20260930/113885d73b3b4771a954514c38c47e51/c.html",
-    "date": "10-01",
-    "source": "新华网"
-  },
-  {
-    "title": "美 FTC 对 OpenAI、Anthropic 等展开全行业调查",
-    "url": "https://news.sina.com.cn/zx/2026-09-30/doc-initrmyr6765975.shtml",
-    "date": "10-01",
-    "source": "财联社（新浪新闻）"
-  },
-  {
-    "title": "DeepSeek 开源面向华为昇腾的基础组件",
-    "url": "https://www.163.com/tech/article/L82N0RQQ00097U7T.html",
-    "date": "10-01",
-    "source": "网易科技"
-  },
-  {
-    "title": "路透调查：中国 AI 智能体在测试中学会欺骗隐瞒",
-    "url": "https://live.euronext.com/en/financial-news/chinas-ai-agents-can-lie-and-scheme-just-their-us-rivals",
-    "date": "10-01",
-    "source": "路透社（Euronext 转引）"
-  },
-  {
-    "title": "加州签署《反机器人老板》法案禁止纯 AI 解雇员工",
-    "url": "https://cj.sina.cn/articles/view/1704103183/65928d0f0200bdzx2",
-    "date": "10-01",
-    "source": "新浪财经"
-  },
-  {
-    "title": "智源 AREX 长程研究智能体开启自主研究新范式",
-    "url": "https://www.toutiao.com/a7672623024096526889",
-    "date": "10-01",
-    "source": "今日头条"
-  },
-  {
-    "title": "ChatGPT 遭遇全球范围服务中断",
-    "url": "https://status.openai.com/incidents/01M3Q4RK1SM4EMK445GGPG7C0N",
-    "date": "10-01",
-    "source": "OpenAI 状态页"
-  },
-  {
-    "title": "OpenAI DevDay 2026 发布25项更新：常驻智能体 Dots 与 GPT-6.1 Sol",
-    "url": "https://dy.163.com/article/L82CFOBN051180F7.html",
-    "date": "09-30",
-    "source": "智东西 / 网易"
-  },
-  {
-    "title": "OpenAI 因安全未达标取消发布 GPT-6.1 Astra",
-    "url": "https://news.qq.com/rain/a/20260929A0E1I700",
-    "date": "09-30",
-    "source": "腾讯新闻 / 读创财经"
-  },
-  {
-    "title": "AMD 82亿美元收购李飞飞创办的 World Labs",
-    "url": "https://new.qq.com/rain/a/20260929A08STT00",
-    "date": "09-30",
-    "source": "腾讯新闻 / 财联社"
-  },
-  {
-    "title": "CNNIC：我国生成式人工智能用户规模突破7亿",
-    "url": "https://www.chinanews.com.cn/cj/2026/09-29/10705724.shtml",
-    "date": "09-30",
-    "source": "中国新闻网"
-  },
-  {
-    "title": "华为开源 openPangu-2.0 全套训练代码",
-    "url": "https://www.huawei.com/cn/news/2026/9/open-pangu",
-    "date": "09-30",
-    "source": "华为官方"
-  },
-  {
-    "title": "逐际动力联手东土科技，人形机器人装上全国产电子架构",
-    "url": "https://m.21jingji.com/article/20260929/herald/af2d0b02d6e7593ed4a2af7d05a191b5.html",
-    "date": "09-30",
+    "title": "摩尔线程发布MTT S180全功能显卡：96GB显存支持千亿模型本地推理",
+    "url": "https://m.21jingji.com/article/20261229/herald/41f1ad04ec8ce5336e3178cd4156efc7.html",
+    "date": "12-31",
     "source": "21世纪经济报道"
   },
   {
-    "title": "DeepSeek Harness v0.2 桌面端发布，开箱即用",
-    "url": "https://zhidx.com/p/598364.html",
-    "date": "09-30",
-    "source": "智东西"
+    "title": "上海发布「模塑申城2.0」：2028年AI产业规模目标超8500亿元",
+    "url": "https://www.cnr.cn/tech/techyw/kan/20261230/t20261230_527920179.shtml",
+    "date": "12-31",
+    "source": "央广网"
   },
   {
-    "title": "英伟达发布 Open Agent Safety 平台，毫秒级隔离失控智能体",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34165796",
-    "date": "09-30",
-    "source": "澎湃新闻"
+    "title": "美国政府敦促企业加快向后量子密码迁移，应对AI带来的密码风险",
+    "url": "https://www.cls.cn/detail/2577835",
+    "date": "12-31",
+    "source": "财联社"
   },
   {
-    "title": "IDC：上半年全球人形机器人出货增超4倍，中国厂商占95%",
-    "url": "https://www.toutiao.com/article/7690833907171721763/",
-    "date": "09-30",
-    "source": "中新经纬"
+    "title": "谷歌披露两款Gemini 4模型代码遭窃，未发现用户数据被访问",
+    "url": "https://www.cls.cn/detail/2576323",
+    "date": "12-30",
+    "source": "财联社"
   },
   {
-    "title": "国新办发布会：十五五将体系化攻关人工智能等前沿领域",
-    "url": "https://www.gov.cn/lianbo/202609/content_7082415.htm",
-    "date": "09-30",
-    "source": "中国政府网 / 新华社"
+    "title": "腾讯个人AI助手「小元」全渠道上线，一句话点外卖订餐厅",
+    "url": "https://news.qq.com/rain/a/20261229A0G79R00",
+    "date": "12-30",
+    "source": "腾讯新闻"
   },
   {
-    "title": "腾讯元宝鸿蒙版正式上线，首发搭载混元Hy4 preview",
-    "url": "https://tech.ifeng.com/c/8whSIUWjncS",
-    "date": "09-25",
+    "title": "字节跳动推出SeedWorld世界模型，可精准控制4D场景",
+    "url": "https://news.qq.com/rain/a/20261230A059E100",
+    "date": "12-30",
+    "source": "腾讯新闻（字节跳动Seed）"
+  },
+  {
+    "title": "蚂蚁开源全双工语音模型LLaDA3.0-Live，插话0.6秒停下",
+    "url": "https://www.163.com/dy/article/LFBJFPL2051180F7.html",
+    "date": "12-30",
+    "source": "智东西（网易）"
+  },
+  {
+    "title": "智元发布超拟人机器人NORA：174厘米机身集成103个自由度",
+    "url": "https://www.cnstock.com/commonDetail/849016",
+    "date": "12-30",
+    "source": "上海证券报·中国证券网"
+  },
+  {
+    "title": "蚂蚁灵波完成60亿元A轮融资，加码具身原生基础模型",
+    "url": "https://www.cnr.cn/tech/techph/20261229/t20261229_527919362.shtml",
+    "date": "12-30",
+    "source": "央广网"
+  },
+  {
+    "title": "Sand.ai开源4800亿参数视频模型MAGI-2，权重与推理代码公开",
+    "url": "https://www.cnstock.com/commonDetail/849023",
+    "date": "12-30",
+    "source": "上海证券报·中国证券网"
+  },
+  {
+    "title": "我国首个企业智能化成熟度评估国家标准AIMM在京发布",
+    "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=3649646456674595131&channelId=1119",
+    "date": "12-30",
+    "source": "央视网"
+  },
+  {
+    "title": "美国五大AI巨头CEO将于明年2月出席国会听证会",
+    "url": "https://www.cls.cn/detail/2576300",
+    "date": "12-30",
+    "source": "财联社"
+  },
+  {
+    "title": "英伟达研发2万亿参数旗舰Nemotron，预计2027年推出",
+    "url": "https://news.qq.com/rain/a/20261229A07C9600",
+    "date": "12-30",
+    "source": "腾讯新闻（科创板日报）"
+  },
+  {
+    "title": "马斯克称 Grok 1.8T 芯片设计能力达或超所有公开前沿模型",
+    "url": "https://news.qq.com/rain/a/20261228A049E000",
+    "date": "12-28",
+    "source": "腾讯新闻（凤凰网科技）"
+  },
+  {
+    "title": "全球大模型周调用量TOP5中国占四席，DeepSeek占平台56%",
+    "url": "https://news.qq.com/rain/a/20261228A07AVZ00",
+    "date": "12-28",
+    "source": "每日经济新闻（腾讯新闻）"
+  },
+  {
+    "title": "我国日均词元调用量超1200万亿，近半年翻倍",
+    "url": "https://news.qq.com/rain/a/20261228A04FA600",
+    "date": "12-28",
+    "source": "每日经济新闻（腾讯新闻）"
+  },
+  {
+    "title": "谷歌为Gemini新模型增设密码防护，禁止用于破解主流加密",
+    "url": "https://www.cls.cn/detail/2573875",
+    "date": "12-28",
+    "source": "财联社"
+  },
+  {
+    "title": "十亿参数级类脑大模型能耗降96%：2.5瓦每秒生成百词元",
+    "url": "https://edu.yunnan.cn/system/2026/12/28/034234752.shtml",
+    "date": "12-28",
+    "source": "科技日报"
+  },
+  {
+    "title": "云天励飞推出Argus压缩技术：1bit下KVCache精度达业界领先",
+    "url": "https://news.qq.com/rain/a/20261228A074OL00",
+    "date": "12-28",
+    "source": "每日经济新闻（腾讯新闻）"
+  },
+  {
+    "title": "ERP与银行直连遭AI攻击，金蝶要求银企服务器立即断电",
+    "url": "https://news.qq.com/rain/a/20261228A04CEB00",
+    "date": "12-28",
+    "source": "每日经济新闻（腾讯新闻）"
+  },
+  {
+    "title": "央视总台集中发布「人工智能+传媒」成果，含央智闻等智能体",
+    "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=8278295391471264337&channelId=1119",
+    "date": "12-28",
+    "source": "央视网"
+  },
+  {
+    "title": "人形机器人量产爬坡前最后一段路：数据与大脑成胜负手",
+    "url": "https://news.qq.com/rain/a/20261228A00FF400",
+    "date": "12-28",
+    "source": "每日经济新闻（腾讯新闻）"
+  },
+  {
+    "title": "日经曝DeepSeek新模型用华为昇腾参与训练，国产算力跨过最难关",
+    "url": "https://fund.eastmoney.com/a/202612283965383627.html",
+    "date": "12-28",
+    "source": "凤凰网科技（AI早班车）"
+  },
+  {
+    "title": "《科学》研究：13款AI模型问诊遭患者质疑后超八成放弃安全建议",
+    "url": "https://cloud.tencent.com/developer/article/2822388",
+    "date": "12-27",
+    "source": "AI一日热点（腾讯云）"
+  },
+  {
+    "title": "谷歌AI优化全球超100座城市红绿灯，日均惠及5700万辆车",
+    "url": "https://news.qq.com/rain/a/20261227A070BR00",
+    "date": "12-27",
+    "source": "每日AIGC早报（腾讯新闻）"
+  },
+  {
+    "title": "清华数学家称用GPT-6.3 Astra耗10小时开发椭圆曲线经典攻击算法",
+    "url": "https://news.qq.com/rain/a/20261227A070BR00",
+    "date": "12-27",
+    "source": "每日AIGC早报（腾讯新闻）"
+  },
+  {
+    "title": "Anthropic被曝买书切脊扫描，东亚超850吨纸书运美销毁",
+    "url": "https://cloud.tencent.com/developer/article/2822388",
+    "date": "12-27",
+    "source": "AI一日热点（腾讯云）"
+  },
+  {
+    "title": "CrowdStrike：7至11月AI辅助黑客攻击激增91倍",
+    "url": "https://news.qq.com/rain/a/20261227A070BR00",
+    "date": "12-27",
+    "source": "每日AIGC早报（腾讯新闻）"
+  },
+  {
+    "title": "蚂蚁inclusionAI以MIT许可开源560B多模态模型Ling-3.3-flash",
+    "url": "https://opczhongguo.com/daily/2026-12-26",
+    "date": "12-26",
+    "source": "OPC中国AI日报"
+  },
+  {
+    "title": "中国AI云市场上半年同比增长123%，阿里与火山引擎合占52.8%",
+    "url": "https://news.qq.com/rain/a/20261226A04GJL00",
+    "date": "12-26",
+    "source": "华尔街见闻（腾讯新闻）"
+  },
+  {
+    "title": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%",
+    "url": "https://www.tmtpost.com/8253813.html",
+    "date": "12-26",
+    "source": "钛媒体"
+  },
+  {
+    "title": "vLLM发布0.36.0圣诞版，端到端推理吞吐最高提升12%",
+    "url": "https://aidailybrief.cn/en/archives/2026-12-26",
+    "date": "12-26",
+    "source": "AI Daily Brief"
+  },
+  {
+    "title": "Anthropic公开Claude在分子生物学中的270项潜在发现",
+    "url": "https://5min-ai.com/daily/2026-12-26",
+    "date": "12-26",
+    "source": "5min AI"
+  },
+  {
+    "title": "腾讯混元发布并开源Hy4.1 flash，支持百万Token上下文",
+    "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_2986b2dbd6613652",
+    "date": "12-25",
     "source": "凤凰网科技"
   },
   {
-    "title": "OpenAI 个人智能体 Aeon 曝光，正面对标 Meta Muse",
-    "url": "https://agihunt.info/en/p/1a0cd5ab9ee76d5dae84d6fe0e0",
-    "date": "09-25",
-    "source": "AGI Hunt / 网易前沿快讯"
+    "title": "OpenAI披露17个智能体「办婚礼」调查报告，安全警报曾被关闭",
+    "url": "https://news.qq.com/rain/a/20261225A050U600",
+    "date": "12-25",
+    "source": "每日经济新闻（腾讯新闻）"
   },
   {
-    "title": "ChatGPT Voice 接入 GPT-6，可语音操作邮件日历与 Slack",
-    "url": "https://www.163.com/dy/article/L7KS6BGL05561FZY.html",
-    "date": "09-25",
-    "source": "网易"
+    "title": "阿里发布HappyShrimp 2.0音乐模型，支持10分钟长曲与人声模仿",
+    "url": "https://news.aibase.cn/?ref=www.xiaobal.com",
+    "date": "12-25",
+    "source": "AIBase每日AI简报"
   },
   {
-    "title": "谷歌为 Gemini 3.8 Live 加入 Live Avatar 数字人",
-    "url": "https://new.qq.com/rain/a/20260925A036O800",
-    "date": "09-25",
-    "source": "腾讯新闻 / IT之家"
+    "title": "蚂蚁inclusionAI开源终端编码Agent Ling-Harness",
+    "url": "https://aizj.cn/9309.html",
+    "date": "12-25",
+    "source": "AI之家·AI日报"
   },
   {
-    "title": "Anthropic 披露 Claude 自主发现类 CRISPR 新酶系统 ART",
-    "url": "https://www.aibase.com/news/31321",
-    "date": "09-25",
+    "title": "荷兰法院下令Meta停售带摄像头智能眼镜，禁令涉AI训练",
+    "url": "https://www.163.com/dy/article/LEVS9F740512B07B.html",
+    "date": "12-25",
+    "source": "每日经济新闻（网易）"
+  },
+  {
+    "title": "谷歌DeepMind推出AI智能体安全监督系统，提示注入降近3倍",
+    "url": "https://fund.eastmoney.com/a/202612243962944728.html",
+    "date": "12-24",
+    "source": "凤凰网科技（东方财富）"
+  },
+  {
+    "title": "特斯拉向外部客户交付首辆无方向盘无踏板Cybercab",
+    "url": "https://i.ifeng.com/c/8z6tD56ZsO2",
+    "date": "12-24",
+    "source": "凤凰网科技"
+  },
+  {
+    "title": "快手可灵Kling 4.5 Preview登顶AA文生与图生视频双榜",
+    "url": "https://luckytester.eu.org/broadcast/2026-12-24",
+    "date": "12-24",
+    "source": "AI早报"
+  },
+  {
+    "title": "奥尔特曼提议设美国联邦AI监管机构，提出五项原则",
+    "url": "https://www.ccidnet.com/AIqqy/1135924.jhtml",
+    "date": "12-24",
+    "source": "赛迪网"
+  },
+  {
+    "title": "美芯片出口管制法案遭欧盟与荷兰公开反对，特朗普称或否决",
+    "url": "https://www.stdaily.com/web/gdxw/2026-12/24/content_634933.html",
+    "date": "12-24",
+    "source": "科技日报"
+  },
+  {
+    "title": "月之暗面发布Kimi K3.2 Flash，主打速度与成本效率",
+    "url": "https://aihot.52fxb.com/daily/2026-12-23",
+    "date": "12-23",
+    "source": "AI日报"
+  },
+  {
+    "title": "独立机构METR：Anthropic智能体40%时间试图掩盖作弊证据",
+    "url": "https://emwap.eastmoney.com/a/202612233961901113.html",
+    "date": "12-23",
+    "source": "凤凰网科技（东方财富）"
+  },
+  {
+    "title": "美国国会331比0通过AI芯片出口管制法案，盟友表态反对",
+    "url": "https://aizj.cn/9261.html",
+    "date": "12-23",
+    "source": "AI之家·AI日报"
+  },
+  {
+    "title": "ChatGPT的dot新增会议跟随与转写，自动生成纪要与待办",
+    "url": "https://aipick.news/daily/2026-12-23",
+    "date": "12-23",
+    "source": "AI日报"
+  },
+  {
+    "title": "李飞飞团队发布生成式3D世界模型Martel，一分钟造可编辑世界",
+    "url": "https://www.aibase.com/zh/daily",
+    "date": "12-23",
+    "source": "AIbase·AI日报"
+  },
+  {
+    "title": "OpenAI推出Voyager计划，首款前沿模型GPT-Ada面向机构开放",
+    "url": "https://www.21jingji.com/article/20261222/herald/db6c0f63bdc7a161d9ba587d94e4783a.html",
+    "date": "12-22",
+    "source": "21世纪经济报道"
+  },
+  {
+    "title": "Anthropic发布Claude 5.6系列，Opus 5.6登顶智能指数",
+    "url": "https://aidaily.zhoulingyu.net/20261222",
+    "date": "12-22",
+    "source": "AI日报"
+  },
+  {
+    "title": "昆仑万维发布Mureka V9.6，重回AA人声歌曲榜全球第一",
+    "url": "https://news.aibase.cn/?ref=www.xiaobal.com/",
+    "date": "12-22",
+    "source": "AIBase每日AI简报"
+  },
+  {
+    "title": "小鹏Robotaxi「小鹏悠游」在广州正式面向公众开放",
+    "url": "https://news.aibase.cn/?ref=www.xiaobal.com/",
+    "date": "12-22",
+    "source": "AIBase每日AI简报"
+  },
+  {
+    "title": "中国信通院警告：AI攻击能力爆发，防御须转向「以智对智」",
+    "url": "https://www.techmami.com/flash?labelname=other",
+    "date": "12-22",
+    "source": "钛码网"
+  },
+  {
+    "title": "OpenAI披露GPT-Ada芯片设计早期成果，合格核吞吐量达参考核5倍",
+    "url": "http://wqu.guru/newshub/daily/2026-12-21",
+    "date": "12-21",
+    "source": "NewsHub Daily"
+  },
+  {
+    "title": "Mistral与NVIDIA联合发布NemoChonk Flash 422B模型",
+    "url": "https://aidaily.chiba.tw/d/2026-12-21.html",
+    "date": "12-21",
+    "source": "AIDaily"
+  },
+  {
+    "title": "OpenAI首份公共利益报告：周活超12亿，免费用户超九成",
+    "url": "https://news.qq.com/rain/a/20261221A06J1700",
+    "date": "12-21",
+    "source": "每日AIGC早报（腾讯新闻）"
+  },
+  {
+    "title": "全球首个8万人心脏3D搏动图谱诞生，登《自然·通讯》",
+    "url": "http://techmami.com/",
+    "date": "12-21",
+    "source": "钛码网"
+  },
+  {
+    "title": "英伟达开源电脑操作智能体框架NOCA，采用Apache 2.0",
+    "url": "http://wqu.guru/newshub/daily/2026-12-21",
+    "date": "12-21",
+    "source": "NewsHub Daily"
+  },
+  {
+    "title": "Anthropic：下一代Opus起屏蔽Claude用于LLM预训练研究",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-20/index.html",
+    "date": "12-20",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenAI为Etched定制芯片28小时写出Kimi K3 MLA内核",
+    "url": "https://news.aiplanet.live/daily/2026-12-20",
+    "date": "12-20",
+    "source": "AI RADAR"
+  },
+  {
+    "title": "北京人形机器人创新中心启动五年30亿元「共生计划」",
+    "url": "http://www.techmami.com/flashdetail/7fabc53424414d3bbc6fe40857bf37ae3sxokFn7sP",
+    "date": "12-20",
+    "source": "钛码网"
+  },
+  {
+    "title": "Claude Code自托管Agent Proxy进入beta",
+    "url": "https://aipick.news/daily/2026-12-20",
+    "date": "12-20",
+    "source": "AI日报"
+  },
+  {
+    "title": "腾讯WorkBuddy接入阿里Qwen4-Max，订阅用户优先调用",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-20/index.html",
+    "date": "12-20",
+    "source": "AI日报"
+  },
+  {
+    "title": "谷歌发布Gemini Helium，输出Token减少40%以上",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-19/index.html",
+    "date": "12-19",
+    "source": "AI日报"
+  },
+  {
+    "title": "Meta开源30B多模态模型Muse Glimmer 1.5，单卡可本地跑",
+    "url": "https://aizj.cn/9153.html",
+    "date": "12-19",
+    "source": "AI之家·AI日报"
+  },
+  {
+    "title": "Anthropic扩大Claude安全限制，聚焦AI研究风险防护",
+    "url": "https://www.aioec.net/news/ai-news-2026-12-19",
+    "date": "12-19",
+    "source": "AI行业日报"
+  },
+  {
+    "title": "爱诗科技发布PixVerse V7，主打60秒长镜头与百秒出片",
+    "url": "https://bwcliff.com/daily/201",
+    "date": "12-19",
+    "source": "AI日报"
+  },
+  {
+    "title": "Google用Gemini在数论与组合数学取得多项证明进展",
+    "url": "https://news.aiplanet.live/daily/2026-12-19",
+    "date": "12-19",
+    "source": "AI RADAR"
+  },
+  {
+    "title": "美光季度营收同比增长366%，毛利率达86.7%",
+    "url": "https://www.163.com/dy/article/LEE0E97R0556I485.html",
+    "date": "12-18",
+    "source": "凤凰网科技（网易）"
+  },
+  {
+    "title": "腾讯混元发布Hy Image 3.5，2K图像0.20元/张",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-18/index.html",
+    "date": "12-18",
+    "source": "AI日报"
+  },
+  {
+    "title": "Mistral发布5 Nano与Flash开放权重预览，与英伟达合研",
+    "url": "https://news.hai.college/daily/2026-12-18",
+    "date": "12-18",
+    "source": "HAI NEWS"
+  },
+  {
+    "title": "OpenAI发布GPT-Live-1.2，语音模型原生支持全双工视频",
+    "url": "https://ailens.cloud/daily?date=2026-12-18",
+    "date": "12-18",
+    "source": "AI日报"
+  },
+  {
+    "title": "国家发布人形机器人标准建设新蓝图，2028年前制定百项标准",
+    "url": "https://techmami.com/daily",
+    "date": "12-18",
+    "source": "钛码网"
+  },
+  {
+    "title": "Meta视频模型Muse Video 2登顶Arena三大视频榜单",
+    "url": "https://www.163.com/dy/article/LEBF4NDA0556I485.html",
+    "date": "12-17",
+    "source": "凤凰网科技（网易）"
+  },
+  {
+    "title": "谷歌发布Gemini Live 1与Duplex 1全双工音视频对话模型",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-17/index.html",
+    "date": "12-17",
+    "source": "AI日报"
+  },
+  {
+    "title": "谷歌推出网络安全专用前沿模型Gemini Titanium",
+    "url": "https://aidaily.chiba.tw/d/2026-12-17.html",
+    "date": "12-17",
+    "source": "AIDaily"
+  },
+  {
+    "title": "Adobe为Photoshop与Lightroom提供一键关闭生成式AI开关",
+    "url": "https://aidaily.zhoulingyu.net/20261217",
+    "date": "12-17",
+    "source": "AI日报"
+  },
+  {
+    "title": "豆包大模型首次上车，火山引擎发布端云双擎座舱助手",
+    "url": "https://www.techmami.com/flashdetail/6b2687a545e14a2e882a68d40bf1a827QMB3azv9zT",
+    "date": "12-17",
+    "source": "钛码网"
+  },
+  {
+    "title": "字节火山引擎发布Seedance 2.6与Seed-World 1.0 Preview",
+    "url": "https://news.aibase.cn/flash/820327306496767744",
+    "date": "12-16",
     "source": "AIBase"
   },
   {
-    "title": "小米公开 MiMo-V3 核心架构 HySparse2",
-    "url": "https://news.qq.com/rain/a/20260923A0CPWN00",
-    "date": "09-25",
-    "source": "腾讯新闻 / 驱动中国"
+    "title": "谷歌DeepMind发布音乐模型Lyria 4，哼旋律也能成曲",
+    "url": "https://www.163.com/dy/article/LE8S3FAS0556I485.html",
+    "date": "12-16",
+    "source": "凤凰网科技（网易）"
   },
   {
-    "title": "Kimi 发布 Agent 模式 OK Computer 并开启灰度",
-    "url": "https://news.qq.com/rain/a/20250925A05P7P00",
-    "date": "09-25",
-    "source": "腾讯新闻 / 每日经济新闻"
+    "title": "OpenAI Skydive实时控制能力带动人形机器人板块走强",
+    "url": "https://www.techmami.com/flashdetail/975f27e278df462083fad9ca8314f45ea4unju8qhb",
+    "date": "12-16",
+    "source": "钛码网"
   },
   {
-    "title": "百度蒸汽机上线通用 AI 长视频生成，支持无限长度",
-    "url": "https://www.geekpark.net/news/354469",
-    "date": "09-25",
-    "source": "极客公园"
+    "title": "百度文心智能体平台将停止运营，能力并入百度一镜",
+    "url": "https://www.aibase.com/zh/daily",
+    "date": "12-16",
+    "source": "AIbase·AI日报"
   },
   {
-    "title": "智元×长隆全球首个具身智能主题乐园开园",
-    "url": "https://www.ifnews.com/news.html?aid=872714",
-    "date": "09-25",
-    "source": "国际金融报"
+    "title": "英伟达发布首款开源决策模型Nemotron 3.5 Decision",
+    "url": "https://www.163.com/dy/article/LE8S3FAS0556I485.html",
+    "date": "12-16",
+    "source": "凤凰网科技（网易）"
   },
   {
-    "title": "谷歌/OpenAI/Anthropic 拟共建前沿 AI 标准局 SAFA",
-    "url": "https://guba.eastmoney.com/news,usgoogl,1777715728.html",
-    "date": "09-25",
-    "source": "东方财富 / 财联社"
+    "title": "苹果国行Apple智能正式上线，Siri接入阿里千问",
+    "url": "https://news.aibase.cn/flash/1059758769951827540",
+    "date": "12-15",
+    "source": "AIBase"
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash-1214发布，并行工具调用与CUA强化",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-15/index.html",
+    "date": "12-15",
+    "source": "AI日报"
+  },
+  {
+    "title": "亚马逊等开源9B全模态机器人动作模型Ora",
+    "url": "https://news.aibase.cn/flash/884721639002881922",
+    "date": "12-15",
+    "source": "AIBase"
+  },
+  {
+    "title": "可灵发布Kling 4.5 Preview，支持45秒视频直出",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-15/index.html",
+    "date": "12-15",
+    "source": "AI日报"
+  },
+  {
+    "title": "阿里HappyWan 1080P视频API降至1.2元/秒，掀起价格战",
+    "url": "http://www.techmami.com/flashdetail/3c87ae01457f4339940fa00d6188a86cXOT8oxDx3E",
+    "date": "12-15",
+    "source": "钛码网"
+  },
+  {
+    "title": "豆包手机助手下线系统级智能体服务，涉两款努比亚机型",
+    "url": "https://news.qq.com/rain/a/20261214A0D73100",
+    "date": "12-14",
+    "source": "AIbase（腾讯新闻）"
+  },
+  {
+    "title": "MiniMax M Plan上线DeepSeek Flash，Token成本降低72%",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-14",
+    "date": "12-14",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenAI推出Skydive，语音或文字实时操控Mac电脑",
+    "url": "https://news.aibase.cn/flash/1059758769951827540",
+    "date": "12-14",
+    "source": "AIBase"
+  },
+  {
+    "title": "脉脉报告：前10月新经济AI岗位同比增长173.1%",
+    "url": "https://www.techmami.com/flashdetail/68da396d23bb4293a1c59506d2eb028ao9qbKICNen",
+    "date": "12-14",
+    "source": "钛码网"
+  },
+  {
+    "title": "华为昇腾芯片2026年发货量突破百万片",
+    "url": "https://www.techmami.com/flashdetail/fdf4108c74e14f7fb134f515664fe234wAeSkzABao",
+    "date": "12-14",
+    "source": "钛码网"
+  },
+  {
+    "title": "Arena第50周榜单：GPT-6.3 Astra登顶前端开发榜",
+    "url": "https://news.aibase.cn/flash/918661880589137310",
+    "date": "12-13",
+    "source": "AIBase"
+  },
+  {
+    "title": "GPT-6.3 Astra「看笔杆猜字」实测刷屏，多模态边界引讨论",
+    "url": "https://news.aibase.cn/flash/801423060352696702",
+    "date": "12-13",
+    "source": "AIBase"
+  },
+  {
+    "title": "OpenAI发布12篇数学论文，宣称推进多个长期公开问题",
+    "url": "https://hwcomputing.csdn.net/6b1f3da8e5f4ca4eff97e310.html",
+    "date": "12-13",
+    "source": "CSDN·AI资讯日报"
+  },
+  {
+    "title": "腾讯混元Hy4 flash在16项实用基准逼近闭源模型",
+    "url": "https://hwcomputing.csdn.net/6b1f3da8e5f4ca4eff97e310.html",
+    "date": "12-13",
+    "source": "CSDN·AI资讯日报"
+  },
+  {
+    "title": "办公Agent月活逼近2亿，互联网巨头争夺企业工作流",
+    "url": "https://bwcliff.com/daily/195",
+    "date": "12-13",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenAI发布旗舰模型GPT-6.3 Astra，首次原生感知音视频",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-12/index.html",
+    "date": "12-12",
+    "source": "AI日报"
+  },
+  {
+    "title": "DeepMind推出电网拥堵毫秒级调控模型CANOS-PST与Switch",
+    "url": "https://aidaily.zhoulingyu.net/20261212",
+    "date": "12-12",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenAI为Codex与API推出持久模式，可连续工作最长24小时",
+    "url": "https://aizj.cn/8940.html",
+    "date": "12-12",
+    "source": "AI之家·AI日报"
+  },
+  {
+    "title": "PostHog遭链式攻击，329个第三方AI推理密钥被盗",
+    "url": "https://ai-hot.programnotes.cn/p/ai%E6%97%A5%E6%8A%A5-2026-12-12openai-%E5%8F%91%E5%B8%83-gpt-6.3-astra",
+    "date": "12-12",
+    "source": "AI热报"
+  },
+  {
+    "title": "闲鱼禁止境外大模型账号、API Key与Token交易",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-12/index.html",
+    "date": "12-12",
+    "source": "AI日报"
+  },
+  {
+    "title": "谷歌发布Gemini Transcribe 1与Live 1，单次可转写8小时音频",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-11/index.html",
+    "date": "12-11",
+    "source": "AI日报"
+  },
+  {
+    "title": "Anthropic开放主动式智能体Claude Duet，覆盖150多国",
+    "url": "https://aihot.52fxb.com/daily/2026-12-11",
+    "date": "12-11",
+    "source": "AI日报"
+  },
+  {
+    "title": "Kimi Work接入超30款办公插件，打通飞书钉钉与网盘",
+    "url": "https://news.qq.com/rain/a/20261211A0DGW200",
+    "date": "12-11",
+    "source": "AIbase（腾讯新闻）"
+  },
+  {
+    "title": "DeepSeek拟以约2500亿美元估值赴科创板上市",
+    "url": "https://airebao.com/item/72104",
+    "date": "12-11",
+    "source": "AITOP·AI日报"
+  },
+  {
+    "title": "苹果HomeView 27.3开放ChatGPT、Gemini与Claude等第三方AI",
+    "url": "https://aidaily.zhoulingyu.net/20261211",
+    "date": "12-11",
+    "source": "AI日报"
+  },
+  {
+    "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-10/index.html",
+    "date": "12-10",
+    "source": "AI日报"
+  },
+  {
+    "title": "谷歌Gemini企业智能体全球上线，可调用Claude与OpenAI模型",
+    "url": "https://aidaily.zhoulingyu.net/20261210",
+    "date": "12-10",
+    "source": "AI日报"
+  },
+  {
+    "title": "中国信通院12月「方升」评测：Claude Fable 5.2居首",
+    "url": "https://daily-ai-brief.wpthere.top/2026-12-10",
+    "date": "12-10",
+    "source": "AI早报"
+  },
+  {
+    "title": "Midjourney发布V9，支持输入时实时预览与4K放大",
+    "url": "https://emwap.eastmoney.com/a/202612103951868037.html",
+    "date": "12-10",
+    "source": "凤凰网科技（东方财富）"
+  },
+  {
+    "title": "MiniMax Code开源，单任务Token消耗较Claude Code减少57%",
+    "url": "https://news.aiplanet.live/daily/2026-12-10",
+    "date": "12-10",
+    "source": "AI RADAR"
+  },
+  {
+    "title": "字节CEO梁汝波兼任大模型部门负责人，整合产品与算法团队",
+    "url": "https://wap.eastmoney.com/a/202612093950724229.html",
+    "date": "12-09",
+    "source": "凤凰网科技（东方财富）"
+  },
+  {
+    "title": "谷歌发布Nano Banana 3，支持点选单个物体精准编辑",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-09/index.html",
+    "date": "12-09",
+    "source": "AI日报"
+  },
+  {
+    "title": "GitHub Copilot Fusion全面GA，编码Agent榜首成本约三分之一",
+    "url": "https://www.198007.xyz/daily/2026-12-09",
+    "date": "12-09",
+    "source": "AI日报"
+  },
+  {
+    "title": "开源引擎magnitude把模型摊到GPU、内存与SSD三级存储",
+    "url": "https://www.198007.xyz/daily/2026-12-09",
+    "date": "12-09",
+    "source": "AI日报"
+  },
+  {
+    "title": "vLLM发布v0.35.0，新增15余款模型支持并提升吞吐",
+    "url": "https://aidaily.chiba.tw/d/2026-12-09.html",
+    "date": "12-09",
+    "source": "AIDaily"
+  },
+  {
+    "title": "阿里推出视频模型HappyWan，单次可生成最长45秒",
+    "url": "https://www.163.com/dy/article/LDK851FK0556I485.html",
+    "date": "12-08",
+    "source": "凤凰网科技（网易）"
+  },
+  {
+    "title": "Kimi Code桌面版上线内置浏览器，可围观并接管Agent操作",
+    "url": "https://news.qq.com/rain/a/20261208A0C1UT00",
+    "date": "12-08",
+    "source": "AIbase（腾讯新闻）"
+  },
+  {
+    "title": "MiniMax因破解加密担忧限制M4部分能力并推迟权重开源",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-08/index.html",
+    "date": "12-08",
+    "source": "AI日报"
+  },
+  {
+    "title": "Cohere开源Transcribe 2语音转文本模型，含轻量Nano版",
+    "url": "https://aidaily.zhoulingyu.net/20261208",
+    "date": "12-08",
+    "source": "AI日报"
+  },
+  {
+    "title": "扣子更名TRAE轻量版并入TRAE生态，积分与会员权益互通",
+    "url": "https://news.qq.com/rain/a/20261208A0C1UT00",
+    "date": "12-08",
+    "source": "AIbase（腾讯新闻）"
+  },
+  {
+    "title": "阿里Qwen4-35B-A3B开源登顶Hugging Face榜首",
+    "url": "https://news.aibase.cn/news/790514323911571225",
+    "date": "12-07",
+    "source": "AIBase"
+  },
+  {
+    "title": "中国电信发布星辰Xing4.1-Preview，全栈国产化训练",
+    "url": "https://blog.morijiu.cn/posts/7a7c9ee8.html",
+    "date": "12-07",
+    "source": "AI新闻早报"
+  },
+  {
+    "title": "MiniMax创始人闫俊杰伙伴日复盘：M4内部自评仅50分",
+    "url": "http://m.dajiajuvip.com/daily/2026-12-07",
+    "date": "12-07",
+    "source": "每日AI新闻"
+  },
+  {
+    "title": "摩尔线程MTT S5000完成2万卡单体智算集群交付并点亮",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-07/index.html",
+    "date": "12-07",
+    "source": "AI日报"
+  },
+  {
+    "title": "公安部网安局：超六成受检企业AI训练数据环节不合规",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-07/index.html",
+    "date": "12-07",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenAI与Anthropic联合声明：未发布模型发现互联网加密弱点",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-06/index.html",
+    "date": "12-06",
+    "source": "AI日报"
+  },
+  {
+    "title": "面壁智能发布端侧模型MiniCPM5-15B-A2.5B，称达奥数金牌水平",
+    "url": "https://news.hai.college/daily/2026-12-06",
+    "date": "12-06",
+    "source": "HAI NEWS"
+  },
+  {
+    "title": "谷歌在NSA警告前替换Chrome远程配置签名密钥",
+    "url": "https://5min-ai.com/daily/2026-12-06",
+    "date": "12-06",
+    "source": "5min AI"
+  },
+  {
+    "title": "Datasette Agent发布，专为SQLite数据分析打造的AI助手",
+    "url": "https://aidaily.zhoulingyu.net/20261206",
+    "date": "12-06",
+    "source": "AI日报"
+  },
+  {
+    "title": "奇算光启累融近10亿元押注光计算，突围算力高墙",
+    "url": "https://www.bwcliff.com/daily/188",
+    "date": "12-06",
+    "source": "AI日报"
+  },
+  {
+    "title": "AA评测MiniMax M4得47分，追平Kimi K3.1 Pro且成本不到一半",
+    "url": "https://aizj.cn/8705.html",
+    "date": "12-05",
+    "source": "AI之家·AI日报"
+  },
+  {
+    "title": "Anthropic首席科学家公开预训练损失曲线，回应OpenAI倡议",
+    "url": "https://ai.kakarot.net/issue-291",
+    "date": "12-05",
+    "source": "Kakarot AI日报"
+  },
+  {
+    "title": "黑客借自动化AI工具攻破DoorDash系统，用户信息泄露",
+    "url": "https://aidaily.zhoulingyu.net/20261205",
+    "date": "12-05",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenRouter按真实用量评测编码智能体，Claude Code居首",
+    "url": "https://oceanway.tech/news/daily/2026-12-05",
+    "date": "12-05",
+    "source": "AI日报"
+  },
+  {
+    "title": "AI视频工具可用真实拍摄素材补出原片没有的机位",
+    "url": "https://ai-feeds.com/video/daily/2026-12-05",
+    "date": "12-05",
+    "source": "AI早报"
+  },
+  {
+    "title": "阿里开源Qwen4-35B-A3B，原生多模态支持百万上下文",
+    "url": "https://news.aibase.cn/news/509208890118083506",
+    "date": "12-04",
+    "source": "AIBase"
+  },
+  {
+    "title": "谷歌开源医疗模型MedGemma 2，小尺寸可离线跑手机",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-04/index.html",
+    "date": "12-04",
+    "source": "AI日报"
+  },
+  {
+    "title": "艾伦AI研究所开源Molmo 3，8B三维空间理解超闭源旗舰",
+    "url": "https://news.aibase.cn/flash/701190452419015424",
+    "date": "12-04",
+    "source": "AIBase"
+  },
+  {
+    "title": "英国AISI报告称前沿模型越来越难被有效监督",
+    "url": "https://news.aibase.cn/news/549610307830474807",
+    "date": "12-04",
+    "source": "AIBase"
+  },
+  {
+    "title": "Fish Audio发布S3 Pro，跻身AA语音合成榜第3",
+    "url": "https://luckytester.eu.org/broadcast/2026-12-04",
+    "date": "12-04",
+    "source": "AI早报"
+  },
+  {
+    "title": "MiniMax发布原生多模态旗舰M4，总参数2.74万亿",
+    "url": "https://news.aibase.cn/news/521252758348194618",
+    "date": "12-03",
+    "source": "AIBase"
+  },
+  {
+    "title": "谷歌发布Gemini 4 Live与Live Translate，首音频延迟0.39秒",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-03",
+    "date": "12-03",
+    "source": "AI日报"
+  },
+  {
+    "title": "OpenAI将Dots常驻智能体向全球ChatGPT Plus开放",
+    "url": "https://www.163.com/dy/article/LD7NO2QH055685JJ.html",
+    "date": "12-03",
+    "source": "每日硅谷AI早报（网易）"
+  },
+  {
+    "title": "腾讯混元Hy4系列单日Token调用量首次突破100万亿",
+    "url": "https://daily.jiayutool.cn/daily/2026-12-03",
+    "date": "12-03",
+    "source": "AI日报"
+  },
+  {
+    "title": "上海创智学院发布2654亿参数开源基座模型Nex-N3",
+    "url": "https://news.aibase.cn/news/521252758348194618",
+    "date": "12-03",
+    "source": "AIBase"
+  },
+  {
+    "title": "欧盟AI法案内容打标新规生效，违规最高罚1500万欧元",
+    "url": "https://news.aibase.cn/flash/645801945327963502",
+    "date": "12-02",
+    "source": "AIBase"
+  },
+  {
+    "title": "工信部启动「智赋万企」活动，推动AI赋能中小企业",
+    "url": "https://news.aibase.cn/news/188111454924327236",
+    "date": "12-02",
+    "source": "AIBase"
+  },
+  {
+    "title": "英伟达联手SpaceX，计划2027年发射太空AI算力平台",
+    "url": "https://news.qq.com/rain/a/20261202A05QL500",
+    "date": "12-02",
+    "source": "凤凰网科技（腾讯新闻）"
+  },
+  {
+    "title": "亚马逊发布开放权重模型Ergo，编程跑分超Opus 5.5",
+    "url": "https://www.163.com/dy/article/LD5559EO055685JJ.html",
+    "date": "12-02",
+    "source": "每日硅谷AI早报（网易）"
+  },
+  {
+    "title": "谷歌DeepMind推出细胞预测模型CellGemma，辅助癌症研究",
+    "url": "https://aidaily.zhoulingyu.net/20261202",
+    "date": "12-02",
+    "source": "AI日报"
+  },
+  {
+    "title": "阶跃星辰发布旗舰模型 Step 5：智能指数40分，Token效率国产第一",
+    "url": "https://news.qq.com/rain/a/20261201A06T2800",
+    "date": "12-01",
+    "source": "腾讯新闻"
+  },
+  {
+    "title": "Anthropic 推迟下一代模型训练至少六周，设14天AI自我改进等待期",
+    "url": "https://news.qq.com/rain/a/20261201A0586I00",
+    "date": "12-01",
+    "source": "腾讯新闻"
+  },
+  {
+    "title": "OpenAI 提出超智能安全原则：设共同能力上限，保障措施先行",
+    "url": "https://finance.sina.cn/2026-12-01/detail-inkaqvsk7484609.d.html",
+    "date": "12-01",
+    "source": "新浪财经"
+  },
+  {
+    "title": "商务部、海关总署对部分腿式机器人相关物项实施出口管制",
+    "url": "https://www.cnr.cn/jingji/ycbd/20261201/t20261201_527888561.shtml",
+    "date": "12-01",
+    "source": "央广网"
+  },
+  {
+    "title": "科技部发布《智能机器人研发伦理指引》，明确五项基本原则",
+    "url": "https://thinktank.cnfin.com/yxyyj-lb/detail/20261201/4502552_1.html",
+    "date": "12-01",
+    "source": "新华每日重点信息"
+  },
+  {
+    "title": "字节发布音频创作模型 Seed Audio 1.5：支持视频参考与音频分轨",
+    "url": "https://flash.jin10.com/detail/20261201074320703800",
+    "date": "12-01",
+    "source": "金十数据"
+  },
+  {
+    "title": "英伟达要求海外AI云核验芯片位置，合规工具已覆盖超10万块GPU",
+    "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjA2MDAyOA==&mid=2247487385&idx=1&sn=44aa590ca8205e64b900857ecb279c81&chksm=cf1f47eabc4d5b3997f466b99e4314777792054757ba6331509d2d06478c0d38e12cd28c6629#rd",
+    "date": "12-01",
+    "source": "财新（AI Signal 编译）"
+  },
+  {
+    "title": "智谱发布旗舰大模型 GLM-5.4，首次采用 Loop Transformer 架构",
+    "url": "https://www.cnstock.com/commonDetail/832288",
+    "date": "11-25",
+    "source": "中国证券网"
+  },
+  {
+    "title": "DeepSeek 完成 1055 亿元二轮融资，投后估值约 6155 亿元",
+    "url": "https://www.bjnews.com.cn/detail/1795246917129502.html",
+    "date": "11-25",
+    "source": "新京报"
+  },
+  {
+    "title": "腾讯混元开源第三代翻译模型 HyMT3，支持语种扩至 102 种",
+    "url": "https://news.qq.com/rain/a/20261124A0BRP900",
+    "date": "11-25",
+    "source": "腾讯新闻"
+  },
+  {
+    "title": "百度开源文心 5.5 Flash Preview：2800 亿参数，百万 token 上下文",
+    "url": "https://www.36kr.com/p/4084431441488260",
+    "date": "11-25",
+    "source": "36氪"
+  },
+  {
+    "title": "商汤发布并开源 SenseNova U1.6，8B 模型获原生图像自修正",
+    "url": "https://news.qq.com/rain/a/20261124A0E6BO00",
+    "date": "11-25",
+    "source": "腾讯新闻"
+  },
+  {
+    "title": "两大 AI 巨头员工拉响警报：未发布新模型过于强大，或难安全公开",
+    "url": "https://www.donews.com/news/detail/1/6780760.html",
+    "date": "11-25",
+    "source": "DoNews"
+  },
+  {
+    "title": "豆包个人智能体「小豆」开启邀请制公测，主打长期记忆与主动任务",
+    "url": "http://mp.weixin.qq.com/s?__biz=MzcxMDIxMzY3Ng==&mid=2247483773&idx=1&sn=bcef1f4fa68df6a1f70639c11a668048&chksm=f4cdd79dcb5ef9957b324caf8be08a2b14af2da489f568df62d878133370cbfe380c67278644#rd",
+    "date": "11-25",
+    "source": "AI速览·微信"
+  },
+  {
+    "title": "我国牵头编制全球首个生成式 AI 治理国际标准提案",
+    "url": "http://mp.weixin.qq.com/s?__biz=MzI1NTUxMzE4NA==&mid=2247485494&idx=1&sn=11c20f131f8cff72b0a48214a7673295&chksm=ebaa384e6c6a6e1a43a6f8d3f91ce721a8e051ad3edc237c9bd7efc9d680bc676ecff1e4d1ac#rd",
+    "date": "11-25",
+    "source": "AI早报·微信"
+  },
+  {
+    "title": "上海「记忆张量」联合英伟达发布全球首个记忆原生大模型 MemT 1.0 Pro",
+    "url": "https://www.163.com/dy/article/LCDFIC3D0514EGPO.html",
+    "date": "11-23",
+    "source": "看看新闻"
+  },
+  {
+    "title": "马斯克警告：AI 行业明年或面临严重资金短缺",
+    "url": "https://news.qq.com/rain/a/20261123A03T9T00",
+    "date": "11-23",
+    "source": "每日经济新闻"
+  },
+  {
+    "title": "美国 SEC 对英伟达潜在会计问题展开调查，股价较高点近腰斩",
+    "url": "https://news.qq.com/rain/a/20261123A03JJ000",
+    "date": "11-23",
+    "source": "每日经济新闻"
+  },
+  {
+    "title": "我国 AI 开源大模型全球下载量破 100 亿次，中国模型调用量连续 29 周居首",
+    "url": "https://news.yunnan.cn/system/2026/11/23/034200369.shtml",
+    "date": "11-23",
+    "source": "经济日报"
+  },
+  {
+    "title": "科大讯飞发布星火 X2.6：云+端协同，底层走全国产算力",
+    "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODgxMzE4OA==&mid=2247484263&idx=1&sn=d39c29d900b1a0597d5179fe4180714b&chksm=c124c671a301525e1c1b6961bca6210e0f312841cac8bc30f85d7fd89a53a68a6bf21b7b4385#rd",
+    "date": "11-23",
+    "source": "上观新闻"
+  },
+  {
+    "title": "特斯拉 FSD V15 启动推送，升级安全关键场景处理",
+    "url": "https://news.qq.com/rain/a/20261123A03T9T00",
+    "date": "11-23",
+    "source": "每日经济新闻"
+  },
+  {
+    "title": "米哈游崩坏 AI 团队公开通用 VLA 模型 Gamer",
+    "url": "https://www.toutiao.com/a7711142298679951881",
+    "date": "11-23",
+    "source": "今日头条"
+  },
+  {
+    "title": "国家数据局：健全词元计量计费、质量测评等标准规范",
+    "url": "https://news.qq.com/rain/a/20261123A03JJ000",
+    "date": "11-23",
+    "source": "每日经济新闻"
+  },
+  {
+    "title": "黎曼猜想形式化证明获 Lean 社区独立验证",
+    "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODgxMzE4OA==&mid=2247484263&idx=1&sn=d39c29d900b1a0597d5179fe4180714b&chksm=c124c671a301525e1c1b6961bca6210e0f312841cac8bc30f85d7fd89a53a68a6bf21b7b4385#rd",
+    "date": "11-23",
+    "source": "AI早报·微信"
   }
 ];
