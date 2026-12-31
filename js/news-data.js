@@ -2,6 +2,73 @@
  * AI家AI户 · 每日AI资讯数据
  * 结构：每个元素为 { date, display, weekday, items:[ {title,url,summary,source} ] }，整体赋值给 window.AIHomeNews = [
 {
+    "date": "2026-12-31",
+    "display": "12月31日",
+    "weekday": "周四",
+    "items": [
+        {
+            "title": "阿里发布图像模型Qwen-Image-3.5，单张生成低至0.08元",
+            "url": "https://news.qq.com/rain/a/20261230A0DS8L00",
+            "summary": "支持百轮连续编辑与10张参考图融合，Arena单图编辑榜国产第一。",
+            "source": "腾讯新闻"
+        },
+        {
+            "title": "阿里推出Qwen-Audio-4系列语音模型，TTS登顶全球第一",
+            "url": "https://www.cnstock.com/commonDetail/849657",
+            "summary": "含Live、TTS、ASR三款，ASR可识别153种语言，部分后训练用真武芯片。",
+            "source": "上海证券报·中国证券网"
+        },
+        {
+            "title": "小米发布Xiaomi-Robotics-2：工厂连续20小时折叠3294个料箱",
+            "url": "https://www.cnr.cn/tech/techgd/20261230/t20261230_527920850.shtml",
+            "summary": "一套权重在陌生环境零样本完成200余项开放任务，计划近期开源。",
+            "source": "央广网"
+        },
+        {
+            "title": "月之暗面推出「Kimi生命科学」套件，集成20项科研技能",
+            "url": "https://www.jiqizhixin.com/articles/2026-12-30-11",
+            "summary": "接入10余个生物医学数据库，支持靶点评估、组学分析与蛋白质设计。",
+            "source": "机器之心"
+        },
+        {
+            "title": "豆包工作上线「创作」入口，点选模板批量出图免写提示词",
+            "url": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638414.html",
+            "summary": "面向电商带货、社媒营销与品牌视觉，一次可生成多张商品套图。",
+            "source": "科技日报"
+        },
+        {
+            "title": "华为2026年销售收入预计首破万亿元，2027年押注AI工厂",
+            "url": "https://www.huawei.com/cn/special-release/new-year-message-2027",
+            "summary": "徐直军新年致辞称算力基础设施是确定性大机会，将集中资源攻算力。",
+            "source": "华为官网"
+        },
+        {
+            "title": "Anthropic挫败类似谷歌的入侵企图，CEO称新年把安全列为首要任务",
+            "url": "https://www.cls.cn/detail/2577907",
+            "summary": "未发现源代码、模型权重或客户数据被盗，阿莫代伊呼吁行业加码防护。",
+            "source": "财联社"
+        },
+        {
+            "title": "摩尔线程发布MTT S180全功能显卡：96GB显存支持千亿模型本地推理",
+            "url": "https://m.21jingji.com/article/20261229/herald/41f1ad04ec8ce5336e3178cd4156efc7.html",
+            "summary": "首款支持硬件光追的国产显卡，兼顾3A游戏与端侧AI算力。",
+            "source": "21世纪经济报道"
+        },
+        {
+            "title": "上海发布「模塑申城2.0」：2028年AI产业规模目标超8500亿元",
+            "url": "https://www.cnr.cn/tech/techyw/kan/20261230/t20261230_527920179.shtml",
+            "summary": "实施十万亿参数模型「攀峰」计划，推动2万台具身机器人实景应用。",
+            "source": "央广网"
+        },
+        {
+            "title": "美国政府敦促企业加快向后量子密码迁移，应对AI带来的密码风险",
+            "url": "https://www.cls.cn/detail/2577835",
+            "summary": "国安局称前沿AI实验室数学新发现威胁部分传统公钥算法，呼吁改用PQC标准。",
+            "source": "财联社"
+        }
+    ]
+},
+{
     "date": "2026-12-30",
     "display": "12月30日",
     "weekday": "周三",
