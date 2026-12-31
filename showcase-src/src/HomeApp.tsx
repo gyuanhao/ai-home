@@ -20,6 +20,7 @@ import {
   Compass,
   Layers,
   Sparkles,
+  CalendarDays,
 } from "lucide-react";
 
 function categoryData(lang: Lang) {
@@ -237,6 +238,23 @@ export default function App() {
                 {t(lang, "homePicker")}
               </a>
             </div>
+
+            <a
+              href="macro-calendar.html"
+              className="group mb-10 flex max-w-xl items-center gap-4 rounded-2xl border border-[#E8542C]/35 bg-[#FFF9F5] px-5 py-4 text-left shadow-[0_2px_14px_rgba(232,84,44,0.06)] transition hover:border-[#E8542C] hover:shadow-[0_6px_22px_rgba(232,84,44,0.12)]"
+            >
+              <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-[#E8542C] text-white">
+                <CalendarDays className="w-5 h-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="flex items-center gap-2">
+                  <strong className="text-base font-bold text-[#1A1A1A]">{t(lang, "homeCtaCalendar")}</strong>
+                  <span className="rounded-full bg-[#E8542C]/12 px-2 py-0.5 text-[11px] font-bold text-[#C9431F]">241 节点 · 37 重磅</span>
+                </span>
+                <span className="mt-0.5 block text-xs text-[#475569]">{t(lang, "topBannerCalendarSub")}</span>
+              </span>
+              <ArrowRight className="w-4 h-4 flex-none text-[#E8542C] transition-transform group-hover:translate-x-1" />
+            </a>
 
             <div className="flex items-baseline gap-8">
               {stats.map((s) => (

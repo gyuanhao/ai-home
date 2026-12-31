@@ -1,6 +1,8 @@
 /**
  * AI家AI户 · 每日AI资讯数据
  * 结构：每个元素为 { date, display, weekday, items:[ {title,url,summary,source} ] }，整体赋值给 window.AIHomeNews = [
+ */
+window.AIHomeNews = [
 {
     "date": "2026-12-31",
     "display": "12月31日",

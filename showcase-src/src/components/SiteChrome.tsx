@@ -59,6 +59,9 @@ export function SiteNav({
 
           <InkLink href="picker.html">{t(lang, "navPicker")}</InkLink>
           <InkLink href="news.html">{t(lang, "navNews")}</InkLink>
+          <InkLink href="macro-calendar.html" className="text-[#E8542C] font-semibold">
+            {t(lang, "navCalendar")}
+          </InkLink>
           <InkLink href="skills.html">{t(lang, "navSkills")}</InkLink>
           <InkLink href="blog/">{t(lang, "navBlog")}</InkLink>
           <InkLink href="papers.html">{t(lang, "navPapers")}</InkLink>
@@ -92,6 +95,19 @@ export function SiteNav({
           </Magnetic>
         </div>
       </div>
+
+      {/* 全站置顶通告条：宏观日历显眼入口 */}
+      <a
+        href="macro-calendar.html"
+        className="block bg-[#1A1A1A] text-[#FAF7F2] text-center py-2 px-4 text-xs sm:text-sm hover:bg-[#2B2B2B] transition-colors"
+      >
+        <span className="inline-flex items-center justify-center gap-2 flex-wrap">
+          <span className="rounded-full bg-[#E8542C] px-2 py-0.5 text-[10px] font-bold tracking-wide">NEW</span>
+          <span className="font-semibold">{t(lang, "topBannerCalendar")}</span>
+          <span className="text-[#FAF7F2]/70 hidden sm:inline">{t(lang, "topBannerCalendarSub")}</span>
+          <ArrowRight className="w-3.5 h-3.5 text-[#E8542C]" />
+        </span>
+      </a>
     </nav>
   );
 }
